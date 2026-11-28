@@ -1,9 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="帕尔马U20 vs 科莫U20|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/13dd7cad914e61b8b36395a47a1e8699.png" group-title="足球",帕尔马U20 vs 科莫U20|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="斯泽格迪 vs 阿贾克|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/bafa12b2d81b62c5d1011585847ae4d5.png" group-title="足球",斯泽格迪 vs 阿贾克|完场
+#EXTINF:-1 tvg-name="普隆尼亚比唐 vs 阿尔马|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ee50148dbf514f819e3e69df0613851c.png" group-title="篮球",普隆尼亚比唐 vs 阿尔马|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="杜阿拉女足 vs 路易斯米诺普夫女足|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/68a7bed8704e895a41f9029c745f3113.png" group-title="足球",杜阿拉女足 vs 路易斯米诺普夫女足|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
@@ -37,31 +35,33 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="国际之星 vs 年轻之星|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/fa361fdfc028e30bd480baf010432b80.png" group-title="足球",国际之星 vs 年轻之星|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="塞帕罕 vs 马赞德兰|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/94bd035b8931736ca6736605492b461a.png" group-title="足球",塞帕罕 vs 马赞德兰|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="迪拜祈祷 vs 迪哈夫拉|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/17b767b98695df2fb512e992dd8a7af4.png" group-title="足球",迪拜祈祷 vs 迪哈夫拉|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4656900.m3u8?auth_key=1795881698-0-0-9a6069f14fdb20dc8c7f131b623d1e1c
+https://pullgz721.qmuiw.com/live/sd-1-4656900.m3u8?auth_key=1795882037-0-0-dc5463174f5849e9c05f6ab481f75e70
 #EXTINF:-1 tvg-name="西伯尼亚女篮 vs 德皮罗女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f6e45bd9f43b6e86c4b6b52069643018.png" group-title="篮球",西伯尼亚女篮 vs 德皮罗女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="达曼协作 vs 利雅得新月|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/381dd852484f06350b771097612cf08e.png" group-title="足球",达曼协作 vs 利雅得新月|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4599650.m3u8?auth_key=1795881698-0-0-eccf1a712fb4ab26841d2ad8a8f04f7e
+https://pullgz721.qmuiw.com/live/sd-1-4599650.m3u8?auth_key=1795882037-0-0-3aa7c39e69e0f317e6ec757d6cea5ba2
 #EXTINF:-1 tvg-name="美因茨 vs 柏林联合|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/7f12d434d84d4f0f9fc87c1894baa89e.png" group-title="足球",美因茨 vs 柏林联合|视频直播
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+https://pullgz721.qmuiw.com/live/hd-zh-1-4566428.m3u8?auth_key=1795882037-0-0-799fa69c7c2d4de7ec72c5a3445e4ea5
 #EXTINF:-1 tvg-name="汉堡 vs 拜仁|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/f37d116acc7e493fbe5145834a7d1b07.png" group-title="足球",汉堡 vs 拜仁|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-1-4566429.m3u8?auth_key=1795881698-0-0-2e19a317b15aa48d0df7f3e745c467c4
+https://pullgz721.qmuiw.com/live/hd-zh-1-4566429.m3u8?auth_key=1795882037-0-0-07c5126bb69ee85e1ceff8e182da6812
 #EXTINF:-1 tvg-name="科隆 vs 埃尔沃斯贝格|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/8820980d12a844e7a76ceac3b6e67730.png" group-title="足球",科隆 vs 埃尔沃斯贝格|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-1-4566431.m3u8?auth_key=1795881698-0-0-38865aabf0280233fadb65e6a6d72066
+https://pullgz721.qmuiw.com/live/hd-zh-1-4566431.m3u8?auth_key=1795882037-0-0-f4752ef63077f74e5237f50c691f7c03
 #EXTINF:-1 tvg-name="帕德博恩 vs 沙尔克04|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/c0875bca20634bb99a6b74840da8c021.png" group-title="足球",帕德博恩 vs 沙尔克04|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-1-4566437.m3u8?auth_key=1795881698-0-0-9f752a10c5c0c7c5f5e01fd2d1af1f34
+https://pullgz721.qmuiw.com/live/hd-zh-1-4566437.m3u8?auth_key=1795882037-0-0-6c3aaf363e749632adcca1f31236b04e
 #EXTINF:-1 tvg-name="阿德米拉 vs 列弗宁|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/17f25472211b78b396faf8c420e7ea8c.png" group-title="足球",阿德米拉 vs 列弗宁|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4568063.m3u8?auth_key=1795881698-0-0-c94020813310d0f5f6ec2fa9c8549f4b
+https://pullgz721.qmuiw.com/live/sd-1-4568063.m3u8?auth_key=1795882037-0-0-d20ac6544e5c223fafd26564121ce069
 #EXTINF:-1 tvg-name="禾斯贝治 vs 奥地利维也纳青年队|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/7728f78df174583d83c160363820e863.png" group-title="足球",禾斯贝治 vs 奥地利维也纳青年队|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4568071.m3u8?auth_key=1795881698-0-0-d3b9d6fdc7428375bb899d776ed2e71f
+https://pullgz721.qmuiw.com/live/sd-1-4568071.m3u8?auth_key=1795882037-0-0-e52d1b52b48af3aaf6384558e7d62e9e
 #EXTINF:-1 tvg-name="布雷根茨 vs 奥地利萨尔斯堡|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/996590571a657e9ca2cfb9f0c88b4a19.png" group-title="足球",布雷根茨 vs 奥地利萨尔斯堡|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4568075.m3u8?auth_key=1795881698-0-0-1d53fe772287e4885348463acb897a51
+https://pullgz721.qmuiw.com/live/sd-1-4568075.m3u8?auth_key=1795882037-0-0-3f8259f85c7949990cb45ae70dec16dd
 #EXTINF:-1 tvg-name="维也纳快速青年队 vs 卡芬堡|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/0ee016717fee86c89e3bb5a3da396202.png" group-title="足球",维也纳快速青年队 vs 卡芬堡|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4568086.m3u8?auth_key=1795881698-0-0-ede59889a15eb6edb3d2da2548aa5107
+https://pullgz721.qmuiw.com/live/sd-1-4568086.m3u8?auth_key=1795882037-0-0-ecf410d703d49e647955e31a5592de77
 #EXTINF:-1 tvg-name="比斯特里察杜克拉 vs 鲁容贝罗克|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/78c592636d88a892a5f0570a3258e810.png" group-title="足球",比斯特里察杜克拉 vs 鲁容贝罗克|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4559196.m3u8?auth_key=1795881698-0-0-4e2648c0e5cbbe416fea6cff06952de0
+https://pullgz721.qmuiw.com/live/sd-1-4559196.m3u8?auth_key=1795882037-0-0-f245dd3ee8846ab739386272204f9554
 #EXTINF:-1 tvg-name="科马尔诺 vs 日利纳|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/89fe091b9d35d31a31f16c4b233ddd6e.jpg" group-title="足球",科马尔诺 vs 日利纳|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4559197.m3u8?auth_key=1795881698-0-0-e5170ff2f224a0edac6e8550d8ebe8d7
+https://pullgz721.qmuiw.com/live/sd-1-4559197.m3u8?auth_key=1795882037-0-0-b3fee10df718fc7840fe603222d1843e
 #EXTINF:-1 tvg-name="波德布雷佐瓦 vs 多瑙斯特雷达|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/a1d0915b7f04059da4b22a1bd753b91c.png" group-title="足球",波德布雷佐瓦 vs 多瑙斯特雷达|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4559198.m3u8?auth_key=1795881698-0-0-24279c3059dba34f7447f7cb05371d17
+https://pullgz721.qmuiw.com/live/sd-1-4559198.m3u8?auth_key=1795882037-0-0-7102e4a51775018d4a8c8867e53289b7
