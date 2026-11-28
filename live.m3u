@@ -1,18 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="博伊西州立女篮 vs 密苏里女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n454b158fa2e4004aef8529881e1bb4c8.png" group-title="篮球",博伊西州立女篮 vs 密苏里女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="哥连泰1975FC vs 山猫FC|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/1d8d49938a4683854f7cd62450cbb7d4.png" group-title="足球",哥连泰1975FC vs 山猫FC|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="巴勒莫 vs 贝内文托|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/7254916ff6c50332b4e1b570068f2825.png" group-title="足球",巴勒莫 vs 贝内文托|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="奥地利卢斯特瑙 vs 维也纳快速|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/12c180baf632b3936c187f6ceee5f2b0.png" group-title="足球",奥地利卢斯特瑙 vs 维也纳快速|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="伊特莱马托卢利 vs 弗勒里梅洛吉斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/3aaffb3bf108444a9a877ee1b8640ea9.png" group-title="足球",伊特莱马托卢利 vs 弗勒里梅洛吉斯|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="狂热者U20 vs 希望国际U20|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/745a5b47a542762173acdee6bdef0370.png" group-title="足球",狂热者U20 vs 希望国际U20|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="埃塞克斯 vs 伦敦骑兵|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fcfa8f34b2aba150b29159f25fbc5877.png" group-title="篮球",埃塞克斯 vs 伦敦骑兵|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="拉夫伯勒骑士队 vs 德比开拓者|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8fb6ac3e200b5b7e2b8f44fd0e3cd992.png" group-title="篮球",拉夫伯勒骑士队 vs 德比开拓者|完场
@@ -26,6 +14,8 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="NB卡斯特利翁女篮 vs 梅利拉萨勒女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/df404b633a98b39fb646f36a83cd6f49.png" group-title="篮球",NB卡斯特利翁女篮 vs 梅利拉萨勒女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="黑辛莱特斯霍芬 vs 拜仁慕尼黑B队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/229fdb4f5725727692400c06495c85a5.png" group-title="篮球",黑辛莱特斯霍芬 vs 拜仁慕尼黑B队|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="CB圣塔安托尼 vs 卡塔赫纳|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e5c0f87856ff9c4756340b199ed54595.png" group-title="篮球",CB圣塔安托尼 vs 卡塔赫纳|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="托普基普狮子女篮 vs 兰德斯特德女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/59cf9d19d4cd327f0659089562b534fd.png" group-title="篮球",托普基普狮子女篮 vs 兰德斯特德女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
@@ -41,13 +31,19 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="卡迪拉苏女篮 vs 阿拉塞斯女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/cfb6267e98941967f0a732d642e6547f.png" group-title="篮球",卡迪拉苏女篮 vs 阿拉塞斯女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="艾尔达马卡比 vs 米格代尔哈曼|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/4732b6d89f3132dd90e8b546d12ea85b.png" group-title="足球",艾尔达马卡比 vs 米格代尔哈曼|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="马略卡女篮 vs 恩斯诺女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6e7911d90affdc0b494188126a3dd563.png" group-title="篮球",马略卡女篮 vs 恩斯诺女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="弗拉米斯卡罗女篮 vs 梅朗特龙什女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8873e26a7c244f858eba3f23825d8280.png" group-title="篮球",弗拉米斯卡罗女篮 vs 梅朗特龙什女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="布雷塔尼女篮 vs 图卢兹女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1838ca1171f54301838999c69e0fb54a.png" group-title="篮球",布雷塔尼女篮 vs 图卢兹女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3937877.m3u8?auth_key=1795898308-0-0-c6b1eaededac10fe64ff29b52d95dcaa
+https://pullgz721.qmuiw.com/live/sd-2-3937877.m3u8?auth_key=1795898620-0-0-8684fa7ba26a0a56bdaa0d8d830619b4
 #EXTINF:-1 tvg-name="GV圣何塞 vs 皇家波托斯|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/366a463aa2c1d3dde4c04891b5f6b735.png" group-title="足球",GV圣何塞 vs 皇家波托斯|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4661459.m3u8?auth_key=1795898308-0-0-2f44e803983b92d3d8fc91cdf2ecf156
+https://pullgz721.qmuiw.com/live/sd-1-4661459.m3u8?auth_key=1795898620-0-0-cc33dd5e56d0c1873cc518574e320c5f
 #EXTINF:-1 tvg-name="中阿肯色大学 vs 西南基督学院|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f91119717ad54fd3b0f02a3d40e769dd.png" group-title="篮球",中阿肯色大学 vs 西南基督学院|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="查他努加大学 vs 特洛伊大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b94b9e4318867ea3defa4c87c4b1d9a3.png" group-title="篮球",查他努加大学 vs 特洛伊大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3949682.m3u8?auth_key=1795898308-0-0-dc731be647a023b6b850b80005ca5aab
+https://pullgz721.qmuiw.com/live/sd-2-3949682.m3u8?auth_key=1795898620-0-0-a24c461bd66390e8a1541972ad0b30b1
 #EXTINF:-1 tvg-name="南印第安纳大学 vs 波尔州立大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/682bb4137ec7de76ce0f9f2668e2d940.png" group-title="篮球",南印第安纳大学 vs 波尔州立大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3949715.m3u8?auth_key=1795898308-0-0-5c73a4d3f3b429679d807c5395bfaaec
+https://pullgz721.qmuiw.com/live/sd-2-3949715.m3u8?auth_key=1795898620-0-0-f7de09ee001429819e4bb662c61fd2b5
