@@ -1,12 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="约克郡巨龙 vs 诺丁汉风帽|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9685ca21ff5a5e9593c0ac0a6f287ef4.png" group-title="篮球",约克郡巨龙 vs 诺丁汉风帽|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="蚱蜢女篮 vs 图伯根女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fe0ebde2d1eb76e26fa0e8970f640588.png" group-title="篮球",蚱蜢女篮 vs 图伯根女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="GDB加格兰迪亚 vs BC瓦伦卡|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8930cce79ae141c9a00cf82ea971fe9c.png" group-title="篮球",GDB加格兰迪亚 vs BC瓦伦卡|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="博伊西州立女篮 vs 密苏里女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n454b158fa2e4004aef8529881e1bb4c8.png" group-title="篮球",博伊西州立女篮 vs 密苏里女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="哥连泰1975FC vs 山猫FC|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/1d8d49938a4683854f7cd62450cbb7d4.png" group-title="足球",哥连泰1975FC vs 山猫FC|完场
@@ -24,6 +18,8 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="萨勒诺92女篮 vs 恩伯迪迪女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0e9b75c53e39c455ca08f17626e68bfd.png" group-title="篮球",萨勒诺92女篮 vs 恩伯迪迪女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="GDC城市 vs 盖亚篮球俱乐部|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6e7eaa9b2d0f5f097666cfd312833971.png" group-title="篮球",GDC城市 vs 盖亚篮球俱乐部|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="阿卡迪米克 vs 奥利维斯福特波尔|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/827541f790f74c74b8be80f7c79a64b1.png" group-title="篮球",阿卡迪米克 vs 奥利维斯福特波尔|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="NB卡斯特利翁女篮 vs 梅利拉萨勒女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/df404b633a98b39fb646f36a83cd6f49.png" group-title="篮球",NB卡斯特利翁女篮 vs 梅利拉萨勒女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
@@ -43,5 +39,11 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="卡迪拉苏女篮 vs 阿拉塞斯女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/cfb6267e98941967f0a732d642e6547f.png" group-title="篮球",卡迪拉苏女篮 vs 阿拉塞斯女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="布雷塔尼女篮 vs 图卢兹女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1838ca1171f54301838999c69e0fb54a.png" group-title="篮球",布雷塔尼女篮 vs 图卢兹女篮|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3937877.m3u8?auth_key=1795897990-0-0-d9cf0f4b47ea2ed2021595f4f07c05f7
 #EXTINF:-1 tvg-name="GV圣何塞 vs 皇家波托斯|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/366a463aa2c1d3dde4c04891b5f6b735.png" group-title="足球",GV圣何塞 vs 皇家波托斯|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4661459.m3u8?auth_key=1795897685-0-0-6da1492c3b78f0a36d8e3d675b32d922
+https://pullgz721.qmuiw.com/live/sd-1-4661459.m3u8?auth_key=1795897990-0-0-60bd5875f4b7275ffa89e43afb32dcad
+#EXTINF:-1 tvg-name="查他努加大学 vs 特洛伊大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b94b9e4318867ea3defa4c87c4b1d9a3.png" group-title="篮球",查他努加大学 vs 特洛伊大学|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3949682.m3u8?auth_key=1795897990-0-0-a0ce63df57377eae0fa70729acc049df
+#EXTINF:-1 tvg-name="南印第安纳大学 vs 波尔州立大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/682bb4137ec7de76ce0f9f2668e2d940.png" group-title="篮球",南印第安纳大学 vs 波尔州立大学|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3949715.m3u8?auth_key=1795897990-0-0-fc609408774e38cf118d44477cea04d7
