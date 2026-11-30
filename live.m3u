@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="埃弗顿VM vs 奥伊金斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/a15d3c8133c8468043cc3ba9ad2dd4e9.png" group-title="足球",埃弗顿VM vs 奥伊金斯|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="努布伦斯 vs 科布雷萨尔|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/1cc8fde7becd389f88e35e0b498202bd.png" group-title="足球",努布伦斯 vs 科布雷萨尔|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="拉卡莱拉联 vs 康塞普西翁大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/5e2db890ff3abaf6db387f1e324a25af.png" group-title="足球",拉卡莱拉联 vs 康塞普西翁大学|完场
@@ -43,10 +41,10 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="皇家班加罗尔 vs 星联队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/4b6b4944af08355d5375a8d95e6a8395.png" group-title="足球",皇家班加罗尔 vs 星联队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="中国女足U15 vs 中国香港女足U15|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/bb7dc6624a99c134d6885d7f651145fd.png" group-title="足球",中国女足U15 vs 中国香港女足U15|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4665662.m3u8?auth_key=1796024034-0-0-e679b438f35e41339d76aed1410d4715
+#EXTINF:-1 tvg-name="中国女足U15 vs 中国香港女足U15|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/bb7dc6624a99c134d6885d7f651145fd.png" group-title="足球",中国女足U15 vs 中国香港女足U15|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="首尔SK骑士后备 vs 昌原LG猎隼二队|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/92de307d33f9eb9dd7fbe9502bca8e1f.png" group-title="篮球",首尔SK骑士后备 vs 昌原LG猎隼二队|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962110.m3u8?auth_key=1796024034-0-0-dc3fed9f8751a54e35aaec7e02f3e05e
+https://pullgz721.qmuiw.com/live/sd-2-3962110.m3u8?auth_key=1796025605-0-0-1e74091132d777de0137e3846c28bcc7
 #EXTINF:-1 tvg-name="特克尼克 vs 班加罗尔联合会|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/cf50e0fa9fa99888b007ce02624296af.png" group-title="足球",特克尼克 vs 班加罗尔联合会|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="佩拉维 vs 帕庄内格洛|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/30b40e89bd2f82dcd754631a5936ae26.png" group-title="足球",佩拉维 vs 帕庄内格洛|未开赛
@@ -74,4 +72,6 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="KF雷普卡U19 vs KF里林杰1995 U19|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/bbed56ceb65b209fb89a5bdeb1f016c4.png" group-title="足球",KF雷普卡U19 vs KF里林杰1995 U19|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="圣贝达红狮 vs EAC将军|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c927fdb4f201b8973d4a0995f62b0ae2.png" group-title="篮球",圣贝达红狮 vs EAC将军|未开赛
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="奥迪希1919 vs 阿拉吉夫杜塞提|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/002e406c00a7ce20bfbf3561068d0b28.png" group-title="足球",奥迪希1919 vs 阿拉吉夫杜塞提|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
