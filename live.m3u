@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="博卡青年 vs 拉普拉塔体操|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/dadc7fc58b2f470a8986ee1bee0cccbe.png" group-title="足球",博卡青年 vs 拉普拉塔体操|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="北得州大学 vs 德瑞克大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5cee53ac1300273bea7214cd96a10147.png" group-title="篮球",北得州大学 vs 德瑞克大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="帕菲克 vs 德沙帕拉多斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/bc4008d6ed294bb6cde931cc924f0408.png" group-title="足球",帕菲克 vs 德沙帕拉多斯|完场
@@ -41,14 +39,14 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="日本女足U15 vs 中国台北女足U15|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/ff153312468760d5edd072a2a89f0460.png" group-title="足球",日本女足U15 vs 中国台北女足U15|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="国王 vs 森林狼|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1fc010aba7ac510b5364e5f76ca4f060.png" group-title="篮球",国王 vs 森林狼|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931753.m3u8?auth_key=1796012151-0-0-789d167d5029801279063dcdc91bd8db
+#EXTINF:-1 tvg-name="国王 vs 森林狼|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1fc010aba7ac510b5364e5f76ca4f060.png" group-title="篮球",国王 vs 森林狼|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="蓝十字 vs 莱昂|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/2addd50487c8f61276d5fff8714f6a5c.png" group-title="足球",蓝十字 vs 莱昂|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4671971.m3u8?auth_key=1796012151-0-0-253c4dc32e12a00ac3793184fb84cf28
+https://pullgz721.qmuiw.com/live/sd-1-4671971.m3u8?auth_key=1796012936-0-0-88366081d241f72adc2bdf6325cb37b7
 #EXTINF:-1 tvg-name="高阳天空枪手预备队 vs 安养正官庄后备队|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/832e62d124a66ee4951e47fbc4312650.png" group-title="篮球",高阳天空枪手预备队 vs 安养正官庄后备队|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962194.m3u8?auth_key=1796012151-0-0-aaa03720c46b89e7fbdc4db7d8777a8e
+https://pullgz721.qmuiw.com/live/sd-2-3962194.m3u8?auth_key=1796012936-0-0-a65c3b315497e2945e660b8eaf9d5b60
 #EXTINF:-1 tvg-name="冈山三环 vs 名古屋战鹰|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/29f80ba7947910cdcebb747a145ec440.png" group-title="篮球",冈山三环 vs 名古屋战鹰|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3934659.m3u8?auth_key=1796012151-0-0-691cc353c0953e388f8f23f1810e996c
+https://pullgz721.qmuiw.com/live/sd-2-3934659.m3u8?auth_key=1796012936-0-0-835e0b0c34d8850475d5e264d06f74d0
 #EXTINF:-1 tvg-name="釜山宙斯盾后备 vs 大邱石油公社飞马二队|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5951f30de22008a12a6c97e37858d0f0.png" group-title="篮球",釜山宙斯盾后备 vs 大邱石油公社飞马二队|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="皇家班加罗尔 vs 星联队|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/4b6b4944af08355d5375a8d95e6a8395.png" group-title="足球",皇家班加罗尔 vs 星联队|未开赛
@@ -80,4 +78,6 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="佩西纳布纳比雷 vs 佩西库提姆联队|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/98086aa28dd31ac080bb9a6de33da339.png" group-title="足球",佩西纳布纳比雷 vs 佩西库提姆联队|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="佩尔西帕尼帕尼艾 vs 栋加拉联|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/f39deb3854873661e38e28b00cf169ac.png" group-title="足球",佩尔西帕尼帕尼艾 vs 栋加拉联|未开赛
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="蒂察尔阿尔曼 vs 雅丹纳博|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/620580ad384044d097de6cc7c3a3cc45.png" group-title="足球",蒂察尔阿尔曼 vs 雅丹纳博|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
