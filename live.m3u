@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="萨斯菲尔德女篮 vs 佩纳罗尔竞技女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b9d05201178b4d7d9c55d28bb81acfa3.jpg" group-title="篮球",萨斯菲尔德女篮 vs 佩纳罗尔竞技女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="奥达科斯 vs 帕莱斯蒂诺|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/7a8bb950293508aeb3199de3c45dd418.png" group-title="足球",奥达科斯 vs 帕莱斯蒂诺|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="埃弗顿VM vs 奥伊金斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/a15d3c8133c8468043cc3ba9ad2dd4e9.png" group-title="足球",埃弗顿VM vs 奥伊金斯|完场
@@ -41,12 +39,12 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="高阳天空枪手预备队 vs 安养正官庄后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/832e62d124a66ee4951e47fbc4312650.png" group-title="篮球",高阳天空枪手预备队 vs 安养正官庄后备队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="冈山三环 vs 名古屋战鹰|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/29f80ba7947910cdcebb747a145ec440.png" group-title="篮球",冈山三环 vs 名古屋战鹰|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3934659.m3u8?auth_key=1796016810-0-0-9ca7cfdf2bdb97efbf6acce15b59baf1
-#EXTINF:-1 tvg-name="釜山宙斯盾后备 vs 大邱石油公社飞马二队|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5951f30de22008a12a6c97e37858d0f0.png" group-title="篮球",釜山宙斯盾后备 vs 大邱石油公社飞马二队|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962111.m3u8?auth_key=1796016810-0-0-00f75f90d08f1fe8c046caf3d862fec8
-#EXTINF:-1 tvg-name="皇家班加罗尔 vs 星联队|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/4b6b4944af08355d5375a8d95e6a8395.png" group-title="足球",皇家班加罗尔 vs 星联队|未开赛
+#EXTINF:-1 tvg-name="冈山三环 vs 名古屋战鹰|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/29f80ba7947910cdcebb747a145ec440.png" group-title="篮球",冈山三环 vs 名古屋战鹰|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="釜山宙斯盾后备 vs 大邱石油公社飞马二队|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5951f30de22008a12a6c97e37858d0f0.png" group-title="篮球",釜山宙斯盾后备 vs 大邱石油公社飞马二队|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3962111.m3u8?auth_key=1796018804-0-0-98f0cc4e8ac7b74d55d94c85374e02a0
+#EXTINF:-1 tvg-name="皇家班加罗尔 vs 星联队|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/4b6b4944af08355d5375a8d95e6a8395.png" group-title="足球",皇家班加罗尔 vs 星联队|视频直播
+https://pullgz721.qmuiw.com/live/sd-1-4672222.m3u8?auth_key=1796018804-0-0-5be6314792d6b39849eacce2f92b045c
 #EXTINF:-1 tvg-name="中国女足U15 vs 中国香港女足U15|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/bb7dc6624a99c134d6885d7f651145fd.png" group-title="足球",中国女足U15 vs 中国香港女足U15|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="加尔瓦尔钻石 vs 北方联FC|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/93fbf10227c11cdd241649aa08c063e3.png" group-title="足球",加尔瓦尔钻石 vs 北方联FC|未开赛
