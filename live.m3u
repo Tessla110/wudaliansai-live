@@ -1,26 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="玻利维亚女足 vs 乌拉圭女足|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/1905c7b0206da8317c42921f04fb1aaa.png" group-title="足球",玻利维亚女足 vs 乌拉圭女足|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="弗鲁米嫩塞U22 vs 弗拉门戈 U22|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a78cdb1930e3c4fb01b37a7674dba08c.png" group-title="篮球",弗鲁米嫩塞U22 vs 弗拉门戈 U22|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="费罗维里亚女足U20 vs 圣托奥林匹克女足U20|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/5e77050dcd17ae256289d39c1f81e05e.png" group-title="足球",费罗维里亚女足U20 vs 圣托奥林匹克女足U20|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="希德罗卡布罗斯 vs 瓜伊拉海盗|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/84e88685f304a914542c22e4a1262209.png" group-title="篮球",希德罗卡布罗斯 vs 瓜伊拉海盗|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="巴西 vs 墨西哥|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2bc5dd83d6d15f000d58b22ec80d5ff7.png" group-title="篮球",巴西 vs 墨西哥|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="康涅狄格大学 vs 莱德大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0c2a64fde5e3a55a894081785797791e.png" group-title="篮球",康涅狄格大学 vs 莱德大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="西部铁路女篮 vs 贝拉萨特吉女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6704afc9a288b6281c0c43aab52c4de1.png" group-title="篮球",西部铁路女篮 vs 贝拉萨特吉女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="达努比奥 vs 尤文提度|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/160c9f3f589e2fb4578e984d2e692d18.png" group-title="足球",达努比奥 vs 尤文提度|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="马里兰洛约拉分校 vs 哈特威克老鹰|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0654541af2b1faa232a9cc0db64cc8ff.png" group-title="篮球",马里兰洛约拉分校 vs 哈特威克老鹰|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="卡宾州立大学 vs 中宾夕法尼|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9d2caabbed3740c3b26d79e673b7768d.png" group-title="篮球",卡宾州立大学 vs 中宾夕法尼|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="科利奇帕克天鹰 vs 缅因凯尔特人|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/45aa61e9d773f743d7827101dbb3985f.png" group-title="篮球",科利奇帕克天鹰 vs 缅因凯尔特人|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="菲尔莱狄更斯大学 vs 宾汉顿大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/db972cd838c772e92ca86cf5e24e1746.png" group-title="篮球",菲尔莱狄更斯大学 vs 宾汉顿大学|完场
@@ -43,27 +23,51 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="卫奇塔州立 vs 东南密苏里州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/265478fdc99d6f591fe0983207627644.png" group-title="篮球",卫奇塔州立 vs 东南密苏里州立大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="篮网 vs 雷霆|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4150a647c6e381a69980e98bb86582a5.png" group-title="篮球",篮网 vs 雷霆|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931756.m3u8?auth_key=1796092078-0-0-8490b68612fcf346b7ce7fd2010afce7
+#EXTINF:-1 tvg-name="麦克尼斯州立 vs 冠军基督教学院|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/04626efc81ea8fb7c119a3e682abd699.png" group-title="篮球",麦克尼斯州立 vs 冠军基督教学院|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="篮网 vs 雷霆|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4150a647c6e381a69980e98bb86582a5.png" group-title="篮球",篮网 vs 雷霆|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="火箭 vs 湖人|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/bcfe797437f18526ff4e62177021f638.png" group-title="篮球",火箭 vs 湖人|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931757.m3u8?auth_key=1796092078-0-0-c85c7fc49eda904a06eeb69be7cf4088
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931757.m3u8?auth_key=1796094404-0-0-9a77b53bb55d5c390dee06d9350a0c6d
 #EXTINF:-1 tvg-name="罗萨里奥 vs 维拉米特|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/53d65ee17caed44eb4498028786d15eb.png" group-title="篮球",罗萨里奥 vs 维拉米特|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="阿内特加登斯 vs 查珀尔顿|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/04d998a10ab2fd063aff16bfaa7aeb50.png" group-title="足球",阿内特加登斯 vs 查珀尔顿|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4673511.m3u8?auth_key=1796092078-0-0-33e70c8682d89d504fa67e5c452ea3e5
-#EXTINF:-1 tvg-name="独行侠 vs 凯尔特人|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/42d7b5ec22b2eb411d68f94a04eab742.png" group-title="篮球",独行侠 vs 凯尔特人|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931758.m3u8?auth_key=1796092078-0-0-ef08485ad7590113fb8335e62386e7f2
-#EXTINF:-1 tvg-name="雄鹿 vs 马刺|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/172138a954c51bb257ac1ebaa52f01a1.png" group-title="篮球",雄鹿 vs 马刺|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931759.m3u8?auth_key=1796092078-0-0-d47e177a38d54bb2aabaa2ddb72ce8d6
-#EXTINF:-1 tvg-name="埃文斯维尔大学 vs 芝加哥州立大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/849fc62641e06100ebef402bde41cbf9.png" group-title="篮球",埃文斯维尔大学 vs 芝加哥州立大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3953408.m3u8?auth_key=1796092078-0-0-636c01ff393ac20720f70cb1f6a903b7
-#EXTINF:-1 tvg-name="哥伦比亚 vs 美国|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f0e9a9583338450b975d615d4f6e9649.jpg" group-title="篮球",哥伦比亚 vs 美国|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931140.m3u8?auth_key=1796092078-0-0-e0571ce7cc15fe9866c115d65f1845f7
-#EXTINF:-1 tvg-name="中国台北女足U15 vs 中国香港女足U15|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/60f01075cd719f541bf10aded8424ea7.png" group-title="足球",中国台北女足U15 vs 中国香港女足U15|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4665663.m3u8?auth_key=1796092078-0-0-82b780b1b442c98a5f1fe77b56a1dc3f
-#EXTINF:-1 tvg-name="日本女足U15 vs 朝鲜女足U15|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/ff153312468760d5edd072a2a89f0460.png" group-title="足球",日本女足U15 vs 朝鲜女足U15|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4665664.m3u8?auth_key=1796092078-0-0-95825f3fcdaf0b8775b4296766a8084d
-#EXTINF:-1 tvg-name="辅仁大学 vs 高雄师大|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c250f5fa5f6107144ab6a8ee360bbf9c.png" group-title="篮球",辅仁大学 vs 高雄师大|未开赛
+#EXTINF:-1 tvg-name="密苏里州立大学 vs 林登伍德|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/085c3e9138e24937b40356cdd1751ff8.png" group-title="篮球",密苏里州立大学 vs 林登伍德|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="国王 vs 鹈鹕|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1fc010aba7ac510b5364e5f76ca4f060.png" group-title="篮球",国王 vs 鹈鹕|未开赛
+#EXTINF:-1 tvg-name="南达科他大学 vs 蒙大拿州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/23cea312830e49758c1203c7f8a2de84.png" group-title="篮球",南达科他大学 vs 蒙大拿州立大学|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="阿内特加登斯 vs 查珀尔顿|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/04d998a10ab2fd063aff16bfaa7aeb50.png" group-title="足球",阿内特加登斯 vs 查珀尔顿|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="独行侠 vs 凯尔特人|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/42d7b5ec22b2eb411d68f94a04eab742.png" group-title="篮球",独行侠 vs 凯尔特人|视频直播
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931758.m3u8?auth_key=1796094404-0-0-8e2c049d2e7776bfc2e66785ea30ec56
+#EXTINF:-1 tvg-name="雄鹿 vs 马刺|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/172138a954c51bb257ac1ebaa52f01a1.png" group-title="篮球",雄鹿 vs 马刺|视频直播
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931759.m3u8?auth_key=1796094404-0-0-d27dc961f1bd1277effdfc5652ce2a58
+#EXTINF:-1 tvg-name="休斯顿基督大学 vs 西伊利诺大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/dfbadff551a1860e79db191f680fac31.png" group-title="篮球",休斯顿基督大学 vs 西伊利诺大学|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="埃文斯维尔大学 vs 芝加哥州立大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/849fc62641e06100ebef402bde41cbf9.png" group-title="篮球",埃文斯维尔大学 vs 芝加哥州立大学|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3953408.m3u8?auth_key=1796094405-0-0-3fbc6ea9df770c6c3f99fe798df28f84
+#EXTINF:-1 tvg-name="密苏里大学堪萨斯城分校 vs 秘鲁州立学院|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/46bd2d782ff4943ce828e2c20653aeec.png" group-title="篮球",密苏里大学堪萨斯城分校 vs 秘鲁州立学院|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="哥伦比亚 vs 美国|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f0e9a9583338450b975d615d4f6e9649.jpg" group-title="篮球",哥伦比亚 vs 美国|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="中京大学 vs 褔冈大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/40a531c3c0392a92cded8ab7c8efccf6.png" group-title="足球",中京大学 vs 褔冈大学|视频直播
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="中国台北女足U15 vs 中国香港女足U15|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/60f01075cd719f541bf10aded8424ea7.png" group-title="足球",中国台北女足U15 vs 中国香港女足U15|视频直播
+https://pullgz721.qmuiw.com/live/sd-1-4665663.m3u8?auth_key=1796094405-0-0-74d91d3ee2b7d4d4dad3a080b08f76c7
+#EXTINF:-1 tvg-name="日本女足U15 vs 朝鲜女足U15|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/ff153312468760d5edd072a2a89f0460.png" group-title="足球",日本女足U15 vs 朝鲜女足U15|视频直播
+https://pullgz721.qmuiw.com/live/sd-1-4665664.m3u8?auth_key=1796094405-0-0-3b41090cda1fd03017917a29dcd9c0ed
+#EXTINF:-1 tvg-name="大阪体育大学 vs 仙台大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/3390a211ee3c5e82f82160744d31fc40.png" group-title="足球",大阪体育大学 vs 仙台大学|视频直播
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="关西大学 vs 环太平洋大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/9a3885ed7f7118e1d12ef774888861ea.png" group-title="足球",关西大学 vs 环太平洋大学|视频直播
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="国王 vs 鹈鹕|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1fc010aba7ac510b5364e5f76ca4f060.png" group-title="篮球",国王 vs 鹈鹕|视频直播
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931760.m3u8?auth_key=1796094405-0-0-7f3b908abd4daa758f969d0d9b9c34aa
+#EXTINF:-1 tvg-name="体育大学 vs 台钢科技大学|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0f078d3e0734775567ddc89d86bb5926.png" group-title="篮球",体育大学 vs 台钢科技大学|未开赛
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="安养正官庄后备队 vs 尚武二队|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3274e8a3ebfb2ecc144c89d96fa1120e.png" group-title="篮球",安养正官庄后备队 vs 尚武二队|未开赛
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="中国女足U15 vs 韩国女足U15|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/bb7dc6624a99c134d6885d7f651145fd.png" group-title="足球",中国女足U15 vs 韩国女足U15|未开赛
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="KSA青年 vs CFCIU19|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/98f1648858c8bfe0e921c7e432a5cbab.png" group-title="足球",KSA青年 vs CFCIU19|未开赛
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="中信学院 vs 义守大学|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b1c6e98cee66effe11ef2c74fae08ac8.png" group-title="篮球",中信学院 vs 义守大学|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
