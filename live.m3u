@@ -1,10 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="伊蒂哈德丹吉尔 vs 哈撒那|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/d2f2fbc52f72495bbc0499d7cd646be9.png" group-title="足球",伊蒂哈德丹吉尔 vs 哈撒那|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="利马瓦迪后备队 vs 邓根伦后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/4414efe833a14151b915cfeef371d6ba.png" group-title="足球",利马瓦迪后备队 vs 邓根伦后备队|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="克鲁萨德后备队 vs 卡域克流浪后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/9e430845860f8e59e4a4596f07f3b6a0.png" group-title="足球",克鲁萨德后备队 vs 卡域克流浪后备队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="圣罗伦索体育会后备队 vs 艾美利亚诺体育后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/2f4d554691b545a990e9800caa418542.png" group-title="足球",圣罗伦索体育会后备队 vs 艾美利亚诺体育后备队|完场
@@ -41,27 +37,29 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="金斯敦水房 vs 莫利尼斯联|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/49795d03e912a2fba9f26f2fb294695f.png" group-title="足球",金斯敦水房 vs 莫利尼斯联|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="智利 vs 多米尼加|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/876ed63e38aefc8c84c2f9da88b390ac.png" group-title="篮球",智利 vs 多米尼加|视频直播
-https://pullgz721.qmuiw.com/live/hd-en-2-3931142.m3u8?auth_key=1796086151-0-0-f1be2c845c93fe3cdf2259811300902a
+#EXTINF:-1 tvg-name="智利 vs 多米尼加|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/876ed63e38aefc8c84c2f9da88b390ac.png" group-title="篮球",智利 vs 多米尼加|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="帕尔梅拉斯青年队 vs 科林蒂安青年队|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/81f811ef8c45c440e77db5a5241421c3.png" group-title="足球",帕尔梅拉斯青年队 vs 科林蒂安青年队|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4672226.m3u8?auth_key=1796086151-0-0-1c4d9728212a91fa635c759555a6c734
+https://pullgz721.qmuiw.com/live/sd-1-4672226.m3u8?auth_key=1796086459-0-0-1bf3788020a80b255b163e8e4c912b14
 #EXTINF:-1 tvg-name="玻利维亚女足 vs 乌拉圭女足|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/1905c7b0206da8317c42921f04fb1aaa.png" group-title="足球",玻利维亚女足 vs 乌拉圭女足|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4672537.m3u8?auth_key=1796086151-0-0-4637fa0eb218b988de513cc592acc890
+https://pullgz721.qmuiw.com/live/sd-1-4672537.m3u8?auth_key=1796086459-0-0-7ae8cb9c34e1fbda7023014b8bc9dba9
+#EXTINF:-1 tvg-name="弗鲁米嫩塞U22 vs 弗拉门戈 U22|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a78cdb1930e3c4fb01b37a7674dba08c.png" group-title="篮球",弗鲁米嫩塞U22 vs 弗拉门戈 U22|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="费罗维里亚女足U20 vs 圣托奥林匹克女足U20|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/5e77050dcd17ae256289d39c1f81e05e.png" group-title="足球",费罗维里亚女足U20 vs 圣托奥林匹克女足U20|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4674037.m3u8?auth_key=1796086151-0-0-533bbe1715b01806453ec49bf1e93c1c
+https://pullgz721.qmuiw.com/live/sd-1-4674037.m3u8?auth_key=1796086459-0-0-6b373d2dad0966fc59fcf1a2e176b80d
 #EXTINF:-1 tvg-name="巴西 vs 墨西哥|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2bc5dd83d6d15f000d58b22ec80d5ff7.png" group-title="篮球",巴西 vs 墨西哥|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931141.m3u8?auth_key=1796086151-0-0-39cf12985ac60488c66d9b5d31f853cf
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931141.m3u8?auth_key=1796086459-0-0-e9bcdf4b1bcd749d34f9955b7f684a45
 #EXTINF:-1 tvg-name="西部铁路女篮 vs 贝拉萨特吉女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6704afc9a288b6281c0c43aab52c4de1.png" group-title="篮球",西部铁路女篮 vs 贝拉萨特吉女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962283.m3u8?auth_key=1796086151-0-0-7336180262dc9d2812f6660e7257725c
+https://pullgz721.qmuiw.com/live/sd-2-3962283.m3u8?auth_key=1796086459-0-0-385d8d4596d22704d051a17c49c88b59
 #EXTINF:-1 tvg-name="达努比奥 vs 尤文提度|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/160c9f3f589e2fb4578e984d2e692d18.png" group-title="足球",达努比奥 vs 尤文提度|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4667533.m3u8?auth_key=1796086151-0-0-0da83867c836891f01678d8316cf5819
+https://pullgz721.qmuiw.com/live/sd-1-4667533.m3u8?auth_key=1796086459-0-0-18bcd60655f7e9cf3e74bf0138f4fbcd
 #EXTINF:-1 tvg-name="马里兰洛约拉分校 vs 哈特威克老鹰|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0654541af2b1faa232a9cc0db64cc8ff.png" group-title="篮球",马里兰洛约拉分校 vs 哈特威克老鹰|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3951441.m3u8?auth_key=1796086151-0-0-cf1b3df9924471adb955f4ae60b4a481
+https://pullgz721.qmuiw.com/live/sd-2-3951441.m3u8?auth_key=1796086459-0-0-64b5919d05defd91ce0845110d956d78
 #EXTINF:-1 tvg-name="黄蜂 vs 奇才|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/e52f6ac53681289c91703501a960cb3c.png" group-title="篮球",黄蜂 vs 奇才|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931754.m3u8?auth_key=1796086151-0-0-f2f7adb0f38478cca814b2a319d47a07
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931754.m3u8?auth_key=1796086459-0-0-a9ae065502eef158e0480086de6edd55
 #EXTINF:-1 tvg-name="活塞 vs 掘金|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3f82122a48e98eaccc5e71307eba801a.png" group-title="篮球",活塞 vs 掘金|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3931755.m3u8?auth_key=1796086151-0-0-9f70664f449658cc0fbed2ad3f75ce70
+https://pullgz721.qmuiw.com/live/hd-zh-2-3931755.m3u8?auth_key=1796086459-0-0-49dc9bbff50c4b69bc924002e4dd4d53
 #EXTINF:-1 tvg-name="帕尔梅拉斯女足U20 vs 弗拉门戈RJ女足U20|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/59eacd1dd3e4cee2902d5731657e3349.png" group-title="足球",帕尔梅拉斯女足U20 vs 弗拉门戈RJ女足U20|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4674038.m3u8?auth_key=1796086151-0-0-75347d1f86fac45a4ada8f9ff1cdfba8
+https://pullgz721.qmuiw.com/live/sd-1-4674038.m3u8?auth_key=1796086459-0-0-2f404f9710d14ccdd4811d16ce877f54
 #EXTINF:-1 tvg-name="西北大学女篮 vs 伊利诺伊女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f64893592f424131bba6e02b074ec28a.png" group-title="篮球",西北大学女篮 vs 伊利诺伊女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962316.m3u8?auth_key=1796086151-0-0-317ae3dc8a2c2edca3a1b3e4c4ef4f06
+https://pullgz721.qmuiw.com/live/sd-2-3962316.m3u8?auth_key=1796086459-0-0-55e30ae66d443a5dd1395008fe3f0d15
