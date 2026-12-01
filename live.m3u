@@ -1,14 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="谢莫纳城钢铁工人 vs 特拉维夫马卡比|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/7a6c769889e3a61cce015847fe4e1146.png" group-title="足球",谢莫纳城钢铁工人 vs 特拉维夫马卡比|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="金字塔 vs 现代体育|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/0c750c05518db78eeabc97fb11574fed.png" group-title="足球",金字塔 vs 现代体育|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="利贝雷茨山猫 vs 比尔森|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/921d97dcd72f17e0c4fee33828472ba3.png" group-title="篮球",利贝雷茨山猫 vs 比尔森|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="布鲁尔 vs 阿劳|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/1190400e35499d8db850577c1e1ee2a8.png" group-title="足球",布鲁尔 vs 阿劳|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="罗伊 vs 桑坦德竞技|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/9cbf9acbfe6fea03015207e2b5d97a84.png" group-title="足球",罗伊 vs 桑坦德竞技|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="CF安特克拉 vs 莱万特|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/6b4e377974d6bd4cfa5486987a614a66.png" group-title="足球",CF安特克拉 vs 莱万特|完场
@@ -41,15 +33,29 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="辛祖安伦斯B队 vs GRIB埃斯康多诺芬戈|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3defd503fa6d2e49ba646c66e99bfced.png" group-title="篮球",辛祖安伦斯B队 vs GRIB埃斯康多诺芬戈|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="比拉马女篮 vs CBP (W)|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3165f28bcd1262e89f7d2f565018f0ff.png" group-title="篮球",比拉马女篮 vs CBP (W)|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="维多利亚流浪 vs 祖里耶克|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/b7a138a68a0bc7fe89b110254de4b5e2.png" group-title="足球",维多利亚流浪 vs 祖里耶克|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="雅坲奥托都西姆 vs 比达耶特拉维夫巴亚|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/cb48186251bdef0011e7747ff3a2bde2.png" group-title="足球",雅坲奥托都西姆 vs 比达耶特拉维夫巴亚|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="布拉加女篮 vs GD加法尼亚|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/06627c31ad2070debf42dafcbe2cf7d9.png" group-title="篮球",布拉加女篮 vs GD加法尼亚|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="威廉二世 vs SBV精英|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/7b10a020a3acd1ed95d783a1dfa3498e.png" group-title="足球",威廉二世 vs SBV精英|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4665466.m3u8?auth_key=1796157563-0-0-f81277da450cd7bab087c506f5af6232
+https://pullgz721.qmuiw.com/live/sd-1-4665466.m3u8?auth_key=1796157884-0-0-0246f90abf1bc581d94993fae86d770b
 #EXTINF:-1 tvg-name="蓬费拉迪纳 vs 安道尔FC|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/04c7e590f2591a9caaf2faacb9e3a060.png" group-title="足球",蓬费拉迪纳 vs 安道尔FC|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4673346.m3u8?auth_key=1796157563-0-0-2da72662c913a1ca3f78f9e8fe4b4623
+https://pullgz721.qmuiw.com/live/sd-1-4673346.m3u8?auth_key=1796157884-0-0-a50e0e4ecd5c6bfd9767b975d5e4e44b
 #EXTINF:-1 tvg-name="阿尔瓦塞特 vs 拉斯帕尔马斯|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/a2f731e9147f64082f22b9a561425308.png" group-title="足球",阿尔瓦塞特 vs 拉斯帕尔马斯|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4673347.m3u8?auth_key=1796157563-0-0-1d1f81e2efba86de8d035e80081efa21
+https://pullgz721.qmuiw.com/live/sd-1-4673347.m3u8?auth_key=1796157884-0-0-243668f6bdc270ecadbef192e8f4313e
 #EXTINF:-1 tvg-name="莱顿东方 vs 彼得堡联|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/c745531bb274b05b583273531e812783.png" group-title="足球",莱顿东方 vs 彼得堡联|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4562586.m3u8?auth_key=1796157563-0-0-b5b4f93b6d7829ce602101b1282130a9
+https://pullgz721.qmuiw.com/live/sd-1-4562586.m3u8?auth_key=1796157884-0-0-8a279ac435c7792ff6a6363bf7e01816
 #EXTINF:-1 tvg-name="南非女足 vs 厄瓜多尔女足|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/329f02e5494a8daf8d32ba2b8d29cb53.png" group-title="足球",南非女足 vs 厄瓜多尔女足|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4666221.m3u8?auth_key=1796157563-0-0-f71163f6b83c0096a520f2e43435eec0
+https://pullgz721.qmuiw.com/live/sd-1-4666221.m3u8?auth_key=1796157884-0-0-762929fdad0f73513655a356fe5bd2f3
+#EXTINF:-1 tvg-name="拿尔维克女篮 vs 斯特贾南女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/58005dc012ad9b8fb875b082fbae2086.png" group-title="篮球",拿尔维克女篮 vs 斯特贾南女篮|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3926373.m3u8?auth_key=1796157884-0-0-5d1f72e89723c652870b28506cdca8f0
+#EXTINF:-1 tvg-name="阿尔曼女篮 vs 凯夫拉维克女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b9a82042a3e04f2b924560dc65f17a10.jpg" group-title="篮球",阿尔曼女篮 vs 凯夫拉维克女篮|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3926376.m3u8?auth_key=1796157884-0-0-47fec167ea1c35939ef03ebf91cccb90
+#EXTINF:-1 tvg-name="KR雷克雅未克女篮 vs 富佐尼女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/db85a55982f442d5931fad0c9361442b.png" group-title="篮球",KR雷克雅未克女篮 vs 富佐尼女篮|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3926396.m3u8?auth_key=1796157884-0-0-47bc867d6447e70fb63e3d6b42cdaaa3
+#EXTINF:-1 tvg-name="威尔士女足 vs 挪威女足|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/be8d4015e3fcb9b8125f432a775b1cea.png" group-title="足球",威尔士女足 vs 挪威女足|视频直播
+https://pullgz721.qmuiw.com/live/sd-1-4666275.m3u8?auth_key=1796157884-0-0-7cefd6cda53d6b59e72974a6966278e9
