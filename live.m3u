@@ -1,12 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="夏普尔霍德 vs 贝塔尔拉马特甘|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/231661d1150c82a5049bfc27376c2202.png" group-title="足球",夏普尔霍德 vs 贝塔尔拉马特甘|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="贝塔尔佩塔提克瓦 vs 彼达迪华|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/15b1c301038233889f5d4d2477b55697.png" group-title="足球",贝塔尔佩塔提克瓦 vs 彼达迪华|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="阿什凯泽夏普尔 vs 哈普尔布内库塞夫|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/784bad7421287e3b079fb481f904f142.png" group-title="足球",阿什凯泽夏普尔 vs 哈普尔布内库塞夫|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="德国女足U19 vs 挪威女足U19|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/fc0e8a9273ed0db60c8d8593563f5676.png" group-title="足球",德国女足U19 vs 挪威女足U19|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="谢莫纳城钢铁工人 vs 特拉维夫马卡比|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/7a6c769889e3a61cce015847fe4e1146.png" group-title="足球",谢莫纳城钢铁工人 vs 特拉维夫马卡比|完场
@@ -20,8 +14,6 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="罗伊 vs 桑坦德竞技|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/9cbf9acbfe6fea03015207e2b5d97a84.png" group-title="足球",罗伊 vs 桑坦德竞技|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="CF安特克拉 vs 莱万特|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/6b4e377974d6bd4cfa5486987a614a66.png" group-title="足球",CF安特克拉 vs 莱万特|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="波策特克 vs 霍普斯波尔泽拉|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/433ed0004b756fa1bcb5c19648e06508.png" group-title="篮球",波策特克 vs 霍普斯波尔泽拉|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="瑞士女足 vs 奥地利女足|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/7f9879686d1063495d7b6254c1b2fa90.png" group-title="足球",瑞士女足 vs 奥地利女足|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
@@ -41,13 +33,21 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="科罗纳布拉索夫 vs 哥利亚|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/0433e8061a964e2cc07c5827a8d8e56e.png" group-title="足球",科罗纳布拉索夫 vs 哥利亚|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="摩洛哥女足 vs 委内瑞拉女足|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/c2d7f62d04180f5a00453d5bf7d5e7bf.png" group-title="足球",摩洛哥女足 vs 委内瑞拉女足|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4672544.m3u8?auth_key=1796155740-0-0-9cce8399341c72279961ace4954bd583
-#EXTINF:-1 tvg-name="韦斯卡 vs 赫罗纳|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/6d999bbeb544de88d29c17b5a1670272.png" group-title="足球",韦斯卡 vs 赫罗纳|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4673345.m3u8?auth_key=1796155740-0-0-3496bcff6fb4986b2c0232f953601be6
+#EXTINF:-1 tvg-name="摩洛哥女足 vs 委内瑞拉女足|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/c2d7f62d04180f5a00453d5bf7d5e7bf.png" group-title="足球",摩洛哥女足 vs 委内瑞拉女足|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="韦斯卡 vs 赫罗纳|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/6d999bbeb544de88d29c17b5a1670272.png" group-title="足球",韦斯卡 vs 赫罗纳|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="NCR瓦隆古 vs 马亚U23|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/63f25565c58cbd9ff2bf419a25adaeeb.png" group-title="篮球",NCR瓦隆古 vs 马亚U23|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="辛祖安伦斯B队 vs GRIB埃斯康多诺芬戈|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3defd503fa6d2e49ba646c66e99bfced.png" group-title="篮球",辛祖安伦斯B队 vs GRIB埃斯康多诺芬戈|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="威廉二世 vs SBV精英|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/7b10a020a3acd1ed95d783a1dfa3498e.png" group-title="足球",威廉二世 vs SBV精英|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4665466.m3u8?auth_key=1796155740-0-0-57673d9f3d869b2df5e6fb3a37c560cf
+https://pullgz721.qmuiw.com/live/sd-1-4665466.m3u8?auth_key=1796156873-0-0-0dcaedd677912e4ab3c43e4a6028fe0b
 #EXTINF:-1 tvg-name="蓬费拉迪纳 vs 安道尔FC|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/04c7e590f2591a9caaf2faacb9e3a060.png" group-title="足球",蓬费拉迪纳 vs 安道尔FC|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4673346.m3u8?auth_key=1796155740-0-0-643c7b86cb346a7a4bca9d8cf2dcdd8c
+https://pullgz721.qmuiw.com/live/sd-1-4673346.m3u8?auth_key=1796156873-0-0-c3af1b022412c7d8e8d4cef007c8cdc0
 #EXTINF:-1 tvg-name="阿尔瓦塞特 vs 拉斯帕尔马斯|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/a2f731e9147f64082f22b9a561425308.png" group-title="足球",阿尔瓦塞特 vs 拉斯帕尔马斯|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4673347.m3u8?auth_key=1796155740-0-0-10d9da09d92bcc22c263cca64e852176
+https://pullgz721.qmuiw.com/live/sd-1-4673347.m3u8?auth_key=1796156873-0-0-fb367291ed21501ac52f7664e6575852
+#EXTINF:-1 tvg-name="莱顿东方 vs 彼得堡联|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/c745531bb274b05b583273531e812783.png" group-title="足球",莱顿东方 vs 彼得堡联|视频直播
+https://pullgz721.qmuiw.com/live/sd-1-4562586.m3u8?auth_key=1796156873-0-0-f7501afd680a4628f8a3251edf093bf1
+#EXTINF:-1 tvg-name="南非女足 vs 厄瓜多尔女足|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/329f02e5494a8daf8d32ba2b8d29cb53.png" group-title="足球",南非女足 vs 厄瓜多尔女足|视频直播
+https://pullgz721.qmuiw.com/live/sd-1-4666221.m3u8?auth_key=1796156873-0-0-54ad6a1a565b7a1625aa12e567feda2c
