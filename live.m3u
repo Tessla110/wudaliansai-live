@@ -1,14 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="华沙普罗尼亚 vs 琴斯托霍瓦|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/dd7aaee56e3ce94326657a0049b322e0.png" group-title="足球",华沙普罗尼亚 vs 琴斯托霍瓦|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="伊利里亚女篮 vs 多梅尔女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2a0ae95186a3f777c0e64aff0299c37b.png" group-title="篮球",伊利里亚女篮 vs 多梅尔女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="阿比让女篮 vs INJS女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b2f906f3b7adce1f85d847287a2543a8.png" group-title="篮球",阿比让女篮 vs INJS女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="NCA女篮 vs SOA女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/065da5c34c1e825aad24376978733374.png" group-title="篮球",NCA女篮 vs SOA女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="直布罗陀狮子 vs 蒙斯卡尔佩FC|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/4f8024f1634a1750b139286a9e31aa2b.png" group-title="足球",直布罗陀狮子 vs 蒙斯卡尔佩FC|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="佩纳罗尔女足 vs 德芬索女足|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/68b4fd9f62681acaf82ffd68ad2f51f2.png" group-title="足球",佩纳罗尔女足 vs 德芬索女足|完场
@@ -41,13 +33,29 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="巴萨 vs 马竞|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/c88eb303b56b45b088944ed95dc3d443.png" group-title="足球",巴萨 vs 马竞|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="拉科梅特佩克 vs 格鲁波德|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/a940aba2ec5e4e95bcb53d8cc85b2d61.png" group-title="足球",拉科梅特佩克 vs 格鲁波德|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="帕沃内斯 ADMC vs 基亚帕斯足球会二队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/bbeaadb7db2e5f3de135828946b4aa3e.png" group-title="足球",帕沃内斯 ADMC vs 基亚帕斯足球会二队|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="CD奥林匹克滨海 vs 独立的圣维森特|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/afb8f82d6cb987c95a1206431a24277d.png" group-title="足球",CD奥林匹克滨海 vs 独立的圣维森特|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="PDLA FC vs 莫雷洛斯竞技队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/46a8a3c928f0ff956dea151a9a20fff1.png" group-title="足球",PDLA FC vs 莫雷洛斯竞技队|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="巴拿马女足 vs 海地女足|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/438c7bb1094785a397b98eaee7bb34b4.png" group-title="足球",巴拿马女足 vs 海地女足|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4673897.m3u8?auth_key=1796251897-0-0-9e4b948eb92cbe8f8397011116b986b4
+https://pullgz721.qmuiw.com/live/sd-1-4673897.m3u8?auth_key=1796252799-0-0-36ba5c27371d05c2830b290c93ba39dc
 #EXTINF:-1 tvg-name="奥伊金斯 vs 科洛科洛|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/5b7e2bd8e447df96759bba3e225960ea.png" group-title="足球",奥伊金斯 vs 科洛科洛|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4673521.m3u8?auth_key=1796251897-0-0-16801c1726542330c3ce1940dc2bddf1
+https://pullgz721.qmuiw.com/live/sd-1-4673521.m3u8?auth_key=1796252799-0-0-8ff7280da42931f63a7e841e94c8a810
 #EXTINF:-1 tvg-name="雷科莱塔 vs 卢克尼奥竞技|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/f7e33bab2469f4e5b80d4d47cd92b381.png" group-title="足球",雷科莱塔 vs 卢克尼奥竞技|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4631252.m3u8?auth_key=1796251897-0-0-f6affc51a4f52cfa105d141f4aaa3265
+https://pullgz721.qmuiw.com/live/sd-1-4631252.m3u8?auth_key=1796252799-0-0-12ec4f5abc7f171828b0d17d631d2a4d
 #EXTINF:-1 tvg-name="最强者 vs 国民波托西|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/7217d3ac5f9259306e99389e45c40c9a.png" group-title="足球",最强者 vs 国民波托西|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4661469.m3u8?auth_key=1796251897-0-0-3df38089041c79a8a3dba1464227d466
+https://pullgz721.qmuiw.com/live/sd-1-4661469.m3u8?auth_key=1796252799-0-0-34e3df1f407f326b61a85ce570a4b35c
 #EXTINF:-1 tvg-name="圣荷塞 vs 博塔弗戈|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4f8ab1cca77a4214895224deba4560fb.png" group-title="篮球",圣荷塞 vs 博塔弗戈|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3939591.m3u8?auth_key=1796251897-0-0-fcf20face5924970d672b487feff9f84
+https://pullgz721.qmuiw.com/live/sd-2-3939591.m3u8?auth_key=1796252799-0-0-6d3eee1773a95d80584de3eaad6dfb9a
+#EXTINF:-1 tvg-name="卡西亚斯 vs 乌法兹萨|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7f5f87471977ef3beaf282fb215b97bf.png" group-title="篮球",卡西亚斯 vs 乌法兹萨|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3939603.m3u8?auth_key=1796252799-0-0-355ce7ee1e3b8c66e5be2c53eb4af23d
+#EXTINF:-1 tvg-name="弗兰萨 vs 巴乌鲁|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a65268effd9adde355c5816840d3ee14.png" group-title="篮球",弗兰萨 vs 巴乌鲁|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3939614.m3u8?auth_key=1796252799-0-0-c2c10b37f831e7612ad7ad813885e643
+#EXTINF:-1 tvg-name="尤尼奥科林蒂安 vs 福塔雷萨|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0e569925c96627969d2575a42fb75e7b.png" group-title="篮球",尤尼奥科林蒂安 vs 福塔雷萨|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3939625.m3u8?auth_key=1796252800-0-0-134a2c59d82aa53c1097a4b3ce868e24
+#EXTINF:-1 tvg-name="帕图 vs 皮涅鲁斯|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/19e535ee3cee1c98392c69314d5c9df5.png" group-title="篮球",帕图 vs 皮涅鲁斯|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3939717.m3u8?auth_key=1796252800-0-0-409580e26a4fe6b6404a40b3cb7fe04c
