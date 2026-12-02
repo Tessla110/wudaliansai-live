@@ -1,16 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="孟菲斯大学 vs 杰克逊州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fcb93ee75d45a72cea51073b699c289f.png" group-title="篮球",孟菲斯大学 vs 杰克逊州立大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="塔尔图大学 vs 凯拉库尔贝特|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6da772ee3b321396ede879b5b5963270.png" group-title="篮球",塔尔图大学 vs 凯拉库尔贝特|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="黎巴嫩女足U20 vs 伊拉克女足U20|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/a2076c04b56611cd3db183e3fb05765d.png" group-title="足球",黎巴嫩女足U20 vs 伊拉克女足U20|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="雅典AEK vs 特里波利斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/12dcc69bef67aa2a93107e940ee89144.png" group-title="足球",雅典AEK vs 特里波利斯|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="阿里斯 vs 泛塞雷人|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/d361fe8ab5fa2c7fb4f29d1fd4ee1094.png" group-title="足球",阿里斯 vs 泛塞雷人|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="阿特罗米托斯 vs 赫里苏波利|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/71fc6cf6d852d63fd4a4c6aa42337a3c.png" group-title="足球",阿特罗米托斯 vs 赫里苏波利|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="卡拉马塔 vs 塞萨洛尼基|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/e6850535fd540edcc6446d8e30518278.png" group-title="足球",卡拉马塔 vs 塞萨洛尼基|完场
@@ -37,27 +27,37 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="扎奇FC III vs 瓦哈卡CDMX|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/41820edaf8e8e9b02c704b98f3ce5555.png" group-title="足球",扎奇FC III vs 瓦哈卡CDMX|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="巴根熊 vs 维耶|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/bb08399a4e45d15c181d20a434a93b5d.png" group-title="篮球",巴根熊 vs 维耶|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="休达 vs 加的斯|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/cb76c8ffac95e7e5429aca574aab5deb.png" group-title="足球",休达 vs 加的斯|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4673353.m3u8?auth_key=1796238772-0-0-57d007fc0e5fbd1cc0b3c156dd01b9f3
+https://pullgz721.qmuiw.com/live/sd-1-4673353.m3u8?auth_key=1796239659-0-0-cd7a0dc7cca9c4948302b2d606c0774a
 #EXTINF:-1 tvg-name="布加勒斯特快速女篮 vs 瓦伦西亚女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/74b091999a8e2acc4eeea1e5ce9dadbe.png" group-title="篮球",布加勒斯特快速女篮 vs 瓦伦西亚女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="VEF里加 vs 文茨皮尔斯|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/707f12c5ae3134825dcfa8ff0490a9dd.png" group-title="篮球",VEF里加 vs 文茨皮尔斯|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3961947.m3u8?auth_key=1796238772-0-0-28e58f83f699087d86b25cf8ab4991d5
+https://pullgz721.qmuiw.com/live/sd-2-3961947.m3u8?auth_key=1796239659-0-0-d6173d04d7b3bcc6b2588e6915f4834b
 #EXTINF:-1 tvg-name="凯拉KK vs 卡勒夫|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/63c64ecee179918d8e78502ed5011203.png" group-title="篮球",凯拉KK vs 卡勒夫|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3961950.m3u8?auth_key=1796238772-0-0-99c6f0dbcb84c1b15de73334322c02b5
-#EXTINF:-1 tvg-name="阿梅德体育 vs 卡西亚卡|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/52a8c01c49d76f1f74ad148b07ef83f9.png" group-title="足球",阿梅德体育 vs 卡西亚卡|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4667095.m3u8?auth_key=1796238772-0-0-2faf23d4be2d6d5079238920eca69241
-#EXTINF:-1 tvg-name="布加勒斯特快速 vs UTA阿拉德|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/6bb1babe89fffc1f77f25a47db40c847.png" group-title="足球",布加勒斯特快速 vs UTA阿拉德|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4630977.m3u8?auth_key=1796238772-0-0-cd5e762c8c1a31a614144e7232b5a6cd
-#EXTINF:-1 tvg-name="蒂米什瓦拉 vs 胡内多阿拉|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/17b8fef58d3a87d02120d6c5ccbe5755.png" group-title="足球",蒂米什瓦拉 vs 胡内多阿拉|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4630979.m3u8?auth_key=1796238772-0-0-0d5e7ce3d434137197fd85c516e0dc73
+https://pullgz721.qmuiw.com/live/sd-2-3961950.m3u8?auth_key=1796239659-0-0-e98b86d07338775746fe4dfaabe74de5
+#EXTINF:-1 tvg-name="阿梅德体育 vs 卡西亚卡|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/52a8c01c49d76f1f74ad148b07ef83f9.png" group-title="足球",阿梅德体育 vs 卡西亚卡|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="布加勒斯特快速 vs UTA阿拉德|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/6bb1babe89fffc1f77f25a47db40c847.png" group-title="足球",布加勒斯特快速 vs UTA阿拉德|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="米尼罗尔 vs 波图森尼|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/ddd993b2fef3fdff101872bb03cfded8.png" group-title="足球",米尼罗尔 vs 波图森尼|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="蒂米什瓦拉 vs 胡内多阿拉|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/17b8fef58d3a87d02120d6c5ccbe5755.png" group-title="足球",蒂米什瓦拉 vs 胡内多阿拉|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="夏利乌夏利亚女篮 vs 阿尔堤斯女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7f54990664a20926dcce954f9673df5f.jpg" group-title="篮球",夏利乌夏利亚女篮 vs 阿尔堤斯女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="本菲卡B队 vs 阿维什镇|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/d632de160f51426f9734594901c1d021.png" group-title="足球",本菲卡B队 vs 阿维什镇|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4577935.m3u8?auth_key=1796238772-0-0-04cb4088aa1a56f8f890823dfe0690c1
+https://pullgz721.qmuiw.com/live/sd-1-4577935.m3u8?auth_key=1796239659-0-0-65ea848f182b0ef8b17f3e4cb9522471
 #EXTINF:-1 tvg-name="BCC德索纳女篮 vs 布雷塔尼女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4864b0ea7b1b89f38d8100aacbfb8e10.png" group-title="篮球",BCC德索纳女篮 vs 布雷塔尼女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3946309.m3u8?auth_key=1796238772-0-0-606b6dd9cb86ba0362c657a25143234a
+https://pullgz721.qmuiw.com/live/sd-2-3946309.m3u8?auth_key=1796239659-0-0-b4f70235dfc6b5edb8e5366ff9d7434f
 #EXTINF:-1 tvg-name="豪卡尔女篮 vs 廷达斯托尔女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/df5e6ef952236f88809b7e23387f1e9a.png" group-title="篮球",豪卡尔女篮 vs 廷达斯托尔女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3926430.m3u8?auth_key=1796238772-0-0-0520b8a7fac4b122a1cd9d2eae17b91d
+https://pullgz721.qmuiw.com/live/sd-2-3926430.m3u8?auth_key=1796239659-0-0-1da2f9d71530a18a81a293132c19f872
 #EXTINF:-1 tvg-name="萨尔路易斯女篮 vs 塞尔维亚大学生女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/cdba2deaa9f61b998a9845f984877ac7.png" group-title="篮球",萨尔路易斯女篮 vs 塞尔维亚大学生女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3947206.m3u8?auth_key=1796238772-0-0-8add761675adf0cc278c16839422b87b
+https://pullgz721.qmuiw.com/live/sd-2-3947206.m3u8?auth_key=1796239659-0-0-4d400f8e70aae80bc5bbaba2140bb560
+#EXTINF:-1 tvg-name="乌契 vs 锡永|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/2e88ba3cd85f6af489c7cc4c0bc4471b.png" group-title="足球",乌契 vs 锡永|视频直播
+https://pullgz721.qmuiw.com/live/sd-1-4672880.m3u8?auth_key=1796239659-0-0-3355a91f2cf216340bc5dd773e2b402f
+#EXTINF:-1 tvg-name="伊韦尔东 vs 图恩|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/805cc17a4d9338e48c1dc5d0a14995d5.png" group-title="足球",伊韦尔东 vs 图恩|视频直播
+https://pullgz721.qmuiw.com/live/sd-1-4672881.m3u8?auth_key=1796239659-0-0-070086cd84da81406f1ba0cab86ece9d
+#EXTINF:-1 tvg-name="圣特安德雷 vs 埃瓦尔|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/c3d377d10b13f8b39bf1218a60fe77b1.jpg" group-title="足球",圣特安德雷 vs 埃瓦尔|视频直播
+https://pullgz721.qmuiw.com/live/sd-1-4673354.m3u8?auth_key=1796239659-0-0-7e179025eea518f7c9e40a3ad894a193
