@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="路肯瓦德 vs RSV埃因特|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/abda9f7f0edc2f83f8f6988365cd4b52.png" group-title="足球",路肯瓦德 vs RSV埃因特|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="马格德堡二队 vs 莱比锡火车头|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/a2895de682822c5f5d88b367e47b3f31.png" group-title="足球",马格德堡二队 vs 莱比锡火车头|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="埃特斯多夫 vs 翁特哈兴|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/197f1eaff1c8de3e918d9deea9366a11.png" group-title="足球",埃特斯多夫 vs 翁特哈兴|完场
@@ -42,4 +40,6 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="凯拉B队 vs 谭沙鲁公牛|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0a4202fffa572ec052870e1128093385.png" group-title="篮球",凯拉B队 vs 谭沙鲁公牛|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="阿尔塔奇 vs 萨尔茨堡红牛|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/f64db24a9743228fc27cbc1aecbf8658.png" group-title="足球",阿尔塔奇 vs 萨尔茨堡红牛|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4567112.m3u8?auth_key=1796415311-0-0-6111b97710553b2f717b071b15f2cac9
+https://pullgz721.qmuiw.com/live/sd-1-4567112.m3u8?auth_key=1796415646-0-0-9124efbcbc6f9dd4ce2d5d58c8ce49be
+#EXTINF:-1 tvg-name="威尔伯特 vs 巴姆堡格|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/697709811230c3294a4102e2c2475d7b.png" group-title="足球",威尔伯特 vs 巴姆堡格|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
