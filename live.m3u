@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="班加罗尔根源 vs 斯图拉德|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/bc575d043f92657a6dd97751cd326cce.png" group-title="足球",班加罗尔根源 vs 斯图拉德|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="高雄师大 vs 中信学院|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7e28581ee97566ff1f588129ad5005a1.png" group-title="篮球",高雄师大 vs 中信学院|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="加州州立富勒顿分校 vs 萨克拉门托州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3dac1f603c80ff43cc1018b0b45ed147.png" group-title="篮球",加州州立富勒顿分校 vs 萨克拉门托州立大学|完场
@@ -42,9 +40,9 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="星联队 vs 马德拉斯工兵|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/5ad3bc248f9d187464ddd33e064a6f24.png" group-title="足球",星联队 vs 马德拉斯工兵|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="新西兰破坏者 vs 墨尔本联|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/n4e20cb4a61519f6a810b6b307ff8b574.png" group-title="篮球",新西兰破坏者 vs 墨尔本联|视频直播
-https://pullgz721.qmuiw.com/live/hd-en-2-3925946.m3u8?auth_key=1796370457-0-0-1c9e9fd66b36da9e3bed40b76c7cba93
+https://pullgz721.qmuiw.com/live/hd-en-2-3925946.m3u8?auth_key=1796370757-0-0-5ccbc95c7192ef5792831a28b3f6c733
 #EXTINF:-1 tvg-name="义守大学 vs 体育大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3784bd91d117538917a0600e1a2fc7d1.png" group-title="篮球",义守大学 vs 体育大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960871.m3u8?auth_key=1796370457-0-0-f5ca66c4cb90eb83f19b49cd066029bc
+https://pullgz721.qmuiw.com/live/sd-2-3960871.m3u8?auth_key=1796370757-0-0-db96ce2bcd102e98f069b62e111d17a4
 #EXTINF:-1 tvg-name="帕里克玛 vs 班加罗尔联|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/9797959a20ca90fb6901b819293bb1bd.png" group-title="足球",帕里克玛 vs 班加罗尔联|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="UC首都女篮 vs 本迪高精灵女篮|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0bf8d00e9a4df141d819d0be02302d42.png" group-title="篮球",UC首都女篮 vs 本迪高精灵女篮|未开赛
@@ -68,4 +66,6 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="穆罕默德SC vs 孟加拉国警察|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/945908a6546987110c60eaf9cfef05ca.png" group-title="足球",穆罕默德SC vs 孟加拉国警察|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="黎明之子 vs 格勒斯克联|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/a6966c5f961f0a10cce51fc696c00dab.png" group-title="足球",黎明之子 vs 格勒斯克联|未开赛
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="帕庄内格洛 vs 班图尔|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/396212cec58063c981402b3f7b63a8fe.png" group-title="足球",帕庄内格洛 vs 班图尔|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
