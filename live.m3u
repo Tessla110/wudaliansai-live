@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="开拓者 vs 爵士|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4512175b1415f69816e816160093bcc0.png" group-title="篮球",开拓者 vs 爵士|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="加州大学尔湾分校 vs 加州大学河滨分校|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3623f97813f92214463237691477f56d.png" group-title="篮球",加州大学尔湾分校 vs 加州大学河滨分校|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="蒙特雷 vs 瓜达拉哈拉|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/5c3f819a35454f424d85df5757650f8b.png" group-title="足球",蒙特雷 vs 瓜达拉哈拉|完场
@@ -42,20 +40,20 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="PIFA体育 vs 孟买精英|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/ae5b50c9bd74370a5146b477c144f30d.png" group-title="足球",PIFA体育 vs 孟买精英|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="UC首都女篮 vs 本迪高精灵女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0bf8d00e9a4df141d819d0be02302d42.png" group-title="篮球",UC首都女篮 vs 本迪高精灵女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3925798.m3u8?auth_key=1796376477-0-0-a8f4da039bdf2993e2b922cca255a8d4
-#EXTINF:-1 tvg-name="新疆广汇能源后备队 vs 四川锦城后备队|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ndc4e088ffca0baf40c883d07b4fa37c9.png" group-title="篮球",新疆广汇能源后备队 vs 四川锦城后备队|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962813.m3u8?auth_key=1796376477-0-0-3f1a64642b456576a79a66276ad29219
+https://pullgz721.qmuiw.com/live/sd-2-3925798.m3u8?auth_key=1796377359-0-0-759a02b5e47bd524eeb71900407f9de4
+#EXTINF:-1 tvg-name="新疆广汇能源后备队 vs 四川锦城后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ndc4e088ffca0baf40c883d07b4fa37c9.png" group-title="篮球",新疆广汇能源后备队 vs 四川锦城后备队|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="帕里克玛 vs 班加罗尔联|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/9797959a20ca90fb6901b819293bb1bd.png" group-title="足球",帕里克玛 vs 班加罗尔联|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4673458.m3u8?auth_key=1796376477-0-0-7fe585712bcadccca970007d961ca8a7
+https://pullgz721.qmuiw.com/live/sd-1-4673458.m3u8?auth_key=1796377359-0-0-2382df12798879af1e3b5ee1e0fadf5c
 #EXTINF:-1 tvg-name="普雷斯顿莱恩 vs 悉尼联|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/6dff2291fe2e822de2e8068a182c4759.jpg" group-title="足球",普雷斯顿莱恩 vs 悉尼联|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4674218.m3u8?auth_key=1796376477-0-0-fbb5d7e21bb2ffebf05a6f86ebdf13f0
+https://pullgz721.qmuiw.com/live/sd-1-4674218.m3u8?auth_key=1796377359-0-0-02b4d48493dd4f2104ec78161cda426b
 #EXTINF:-1 tvg-name="巴厘联 vs PSM望加锡|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/09fe2ecf88f68970da755f8655d5da8a.png" group-title="足球",巴厘联 vs PSM望加锡|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4614435.m3u8?auth_key=1796376477-0-0-6f40048073faf31722511c4208fe4627
+https://pullgz721.qmuiw.com/live/sd-1-4614435.m3u8?auth_key=1796377359-0-0-4f80c95774cb5f7452550f5b2c92c653
 #EXTINF:-1 tvg-name="佩斯克谏义里 vs 伊森穆朗|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/c80d70c62b8f67dd121a1be0d574bfd5.png" group-title="足球",佩斯克谏义里 vs 伊森穆朗|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4614436.m3u8?auth_key=1796376477-0-0-61af5bdb614343178ae7994fc8577618
+https://pullgz721.qmuiw.com/live/sd-1-4614436.m3u8?auth_key=1796377359-0-0-052857731aae50d81b1281574fe2a636
 #EXTINF:-1 tvg-name="伊拉瓦拉老鹰 vs 悉尼国王|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4eceaeddae174577aa2aed681907c7f7.png" group-title="篮球",伊拉瓦拉老鹰 vs 悉尼国王|视频直播
-https://pullgz721.qmuiw.com/live/hd-en-2-3925945.m3u8?auth_key=1796376477-0-0-20faf5da007d2ca687afafeb6c9277fc
+https://pullgz721.qmuiw.com/live/hd-en-2-3925945.m3u8?auth_key=1796377359-0-0-669fe01dce9063e864337553b2542b21
 #EXTINF:-1 tvg-name="穆罕默德SC vs 孟加拉国警察|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/945908a6546987110c60eaf9cfef05ca.png" group-title="足球",穆罕默德SC vs 孟加拉国警察|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4647029.m3u8?auth_key=1796376477-0-0-b30d7114aa9d8f70e61fbff969f5b566
+https://pullgz721.qmuiw.com/live/sd-1-4647029.m3u8?auth_key=1796377359-0-0-0a568263f77199b616df8b654ee8c6f4
 #EXTINF:-1 tvg-name="台钢科技大学 vs 虎尾科大|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f59b3dac74b44080ab6f607e99dea049.png" group-title="篮球",台钢科技大学 vs 虎尾科大|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960872.m3u8?auth_key=1796376477-0-0-1bc2794e9af43a134379ffd947780300
+https://pullgz721.qmuiw.com/live/sd-2-3960872.m3u8?auth_key=1796377359-0-0-e055007d1a00f1ce799ddb884a20f8ca
