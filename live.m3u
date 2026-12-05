@@ -1,22 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="艾尔科本达斯女篮 vs 莫斯托莱斯女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d28fd076d99b932c58c921a1b800e057.png" group-title="篮球",艾尔科本达斯女篮 vs 莫斯托莱斯女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="普拉森西亚女篮 vs 博尼塔岛女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/105d47099fa3d31c209d06e72ddf20a5.png" group-title="篮球",普拉森西亚女篮 vs 博尼塔岛女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="赫塔费 vs CB托莱多|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c1de70ac80ebd73255861855c01ee658.png" group-title="篮球",赫塔费 vs CB托莱多|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="布里斯托尔飓风 vs 沃京迅雷|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c0239373c97eaf3e512293a55429ad2a.png" group-title="篮球",布里斯托尔飓风 vs 沃京迅雷|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="BBA哈根 vs BSW斯希斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/eabac7e4f907c4cf3fc4150fd68ec9b7.png" group-title="篮球",BBA哈根 vs BSW斯希斯|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="En施韦尔姆篮球 vs SG布伦瑞克|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ccc7a66939ddfa0114bed3e9311f31cb.png" group-title="篮球",En施韦尔姆篮球 vs SG布伦瑞克|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="扎达尔Plus女篮 vs 萨格女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3e61a860d6bd32258ba515f68486bd9c.png" group-title="篮球",扎达尔Plus女篮 vs 萨格女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="史泰比亚 vs 贝内文托|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/00341629f46340bd928496510b3147f9.png" group-title="足球",史泰比亚 vs 贝内文托|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="维也纳快速 vs 林茨|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/649f785bd0a18824c53867bd056990e4.png" group-title="足球",维也纳快速 vs 林茨|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="奥布拉多 vs 毕尔巴鄂|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2a665dd04839b77def746a1280e28a82.png" group-title="篮球",奥布拉多 vs 毕尔巴鄂|完场
@@ -53,3 +37,15 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="维也纳联 vs 特赖斯基兴幼狮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ca123b1670a09cfc65376da4abaa89fd.png" group-title="篮球",维也纳联 vs 特赖斯基兴幼狮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="ASD阿尔波女篮 vs 都灵女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7c770e3a656465d556c1369305489af3.png" group-title="篮球",ASD阿尔波女篮 vs 都灵女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="安德列斯奥斯 vs 瓦尔德塞纳|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fd7301ebcdbbd591c7bde338e7815476.png" group-title="篮球",安德列斯奥斯 vs 瓦尔德塞纳|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="坎皮纳斯联合女篮 vs 圣安德雷女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b1437d240a67e7be139c0be9c6bdad24.png" group-title="篮球",坎皮纳斯联合女篮 vs 圣安德雷女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="中阿肯色大学 vs 堪萨斯克里斯蒂安|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f91119717ad54fd3b0f02a3d40e769dd.png" group-title="篮球",中阿肯色大学 vs 堪萨斯克里斯蒂安|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="布尔日女篮 vs 昂热女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3aab6e9397b5a9d22997327be87fd6c8.png" group-title="篮球",布尔日女篮 vs 昂热女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="伊利里亚 vs 贝尔格莱德游击|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/cf12d07f0d80c42a3e4598c657ec386f.png" group-title="篮球",伊利里亚 vs 贝尔格莱德游击|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3942676.m3u8?auth_key=1796503191-0-0-edecd17a0052089f6b27eddf605c4672
