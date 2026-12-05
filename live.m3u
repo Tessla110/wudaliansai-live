@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="奉节诗橙队 vs 涪陵一德粮油队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/4ba826f334103a94b4e055c782ff0d36.png" group-title="足球",奉节诗橙队 vs 涪陵一德粮油队|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="马拉维U17 vs 马达加斯加U17|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/7bb516d173db1d5acb969d9f18840736.png" group-title="足球",马拉维U17 vs 马达加斯加U17|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="南非U17 vs 博茨瓦纳U17|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/c1f6b3d941e111b4574a3185fa74996b.png" group-title="足球",南非U17 vs 博茨瓦纳U17|完场
@@ -41,27 +39,27 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="金箭后备队 vs 米尔福德后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/b41de7bb56996aa4a2929e191bf39c9a.png" group-title="足球",金箭后备队 vs 米尔福德后备队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="品川区篮球队 vs 山口爱国者|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c7ca68ab3020e187d917fe8a0f467665.png" group-title="篮球",品川区篮球队 vs 山口爱国者|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962583.m3u8?auth_key=1796465231-0-0-12f1815a546779dfcc1049313dd07541
+#EXTINF:-1 tvg-name="品川区篮球队 vs 山口爱国者|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c7ca68ab3020e187d917fe8a0f467665.png" group-title="篮球",品川区篮球队 vs 山口爱国者|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="杰帕拉 vs 阿雷马|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/f4bd932b7d276a93696f4491f334c932.png" group-title="足球",杰帕拉 vs 阿雷马|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4614439.m3u8?auth_key=1796465231-0-0-2c3001653a8c355b4a27da917037c12d
+https://pullgz721.qmuiw.com/live/sd-1-4614439.m3u8?auth_key=1796465531-0-0-24f23bd6465021a5cebc9b4b318da3a9
 #EXTINF:-1 tvg-name="阿德莱德36人 vs 塔斯马尼亚跳伞蚁|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/af9d0a8374fb9658485eadbe1e224f4c.png" group-title="篮球",阿德莱德36人 vs 塔斯马尼亚跳伞蚁|视频直播
-https://pullgz721.qmuiw.com/live/hd-en-2-3925942.m3u8?auth_key=1796465231-0-0-2bf9b24cacef34a431da6b5fea45cd8e
+https://pullgz721.qmuiw.com/live/hd-en-2-3925942.m3u8?auth_key=1796465531-0-0-2a3059569b29f5f8e32ad8d4b8f29f9f
 #EXTINF:-1 tvg-name="阿巴哈尼 vs 巴斯顺达拉国王|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/95ef5a50677bb521f6fdff4168928c44.png" group-title="足球",阿巴哈尼 vs 巴斯顺达拉国王|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4647030.m3u8?auth_key=1796465231-0-0-4c8912886376d5798a294a1ee6abf8f7
+https://pullgz721.qmuiw.com/live/sd-1-4647030.m3u8?auth_key=1796465531-0-0-fc4c1d4c4b4c47ecacdb6c2d85e7ec75
 #EXTINF:-1 tvg-name="兄弟联盟 vs 阿安姆巴格|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/971d8ffad95cbdfb0e3d54245656a603.png" group-title="足球",兄弟联盟 vs 阿安姆巴格|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4647031.m3u8?auth_key=1796465231-0-0-3bfd2c40a2a072097b0b0699da25ed3c
+https://pullgz721.qmuiw.com/live/sd-1-4647031.m3u8?auth_key=1796465531-0-0-0f145f29fb6a9442f86007fe72613219
 #EXTINF:-1 tvg-name="富通FC vs 达卡流浪者|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/03032f281ba9ef416f4f84a19dfd160a.png" group-title="足球",富通FC vs 达卡流浪者|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4647032.m3u8?auth_key=1796465231-0-0-24aa0ccbf1fe1ed5e167b8980db64d3c
+https://pullgz721.qmuiw.com/live/sd-1-4647032.m3u8?auth_key=1796465531-0-0-f0640411723f3e096afb7cdc1a6b0de8
 #EXTINF:-1 tvg-name="MFS拉汉马特 vs MSPCC城市|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/425089fac60d0217667f53cd3fcdcf17.png" group-title="足球",MFS拉汉马特 vs MSPCC城市|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4647034.m3u8?auth_key=1796465231-0-0-b450002a8e0366029121049453309cb2
+https://pullgz721.qmuiw.com/live/sd-1-4647034.m3u8?auth_key=1796465531-0-0-ff3843890f69f426484a5679d20f7485
 #EXTINF:-1 tvg-name="费尔干纳国立大学 vs 莫比乌兹奥林匹克|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/c4958354eae05d5e126c22453ef39a63.png" group-title="足球",费尔干纳国立大学 vs 莫比乌兹奥林匹克|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4675416.m3u8?auth_key=1796465231-0-0-4b4091a670be6bb587df01a264babbd7
+https://pullgz721.qmuiw.com/live/sd-1-4675416.m3u8?auth_key=1796465531-0-0-59ee3c62bc9221a523ed140b13a0eec5
 #EXTINF:-1 tvg-name="恩加达 vs 登巴萨佩瑟登|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/e2a39ebeab42f8f308938918be6ad75f.png" group-title="足球",恩加达 vs 登巴萨佩瑟登|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4675653.m3u8?auth_key=1796465231-0-0-f2f2c8ec43bb4c41161209256acae69b
+https://pullgz721.qmuiw.com/live/sd-1-4675653.m3u8?auth_key=1796465531-0-0-3c793ae0b3644657a171d37e0972561d
 #EXTINF:-1 tvg-name="林同 vs 兴安|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/775fb8eca2172951b0f3d904cabfd337.png" group-title="足球",林同 vs 兴安|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4639904.m3u8?auth_key=1796465231-0-0-a59645adb047c0ceeced65f8c422eaab
+https://pullgz721.qmuiw.com/live/sd-1-4639904.m3u8?auth_key=1796465531-0-0-924913e824405c38c7e7efa4ad609439
 #EXTINF:-1 tvg-name="西悉尼流浪者 vs 珀斯光荣|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/9054259e823c101ccfe523cd527c2e5b.png" group-title="足球",西悉尼流浪者 vs 珀斯光荣|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4590444.m3u8?auth_key=1796465231-0-0-bc127f3afb4b13064102274da1cbe07f
+https://pullgz721.qmuiw.com/live/sd-1-4590444.m3u8?auth_key=1796465531-0-0-afbcea39f7e59213eb96a476ec6f1213
 #EXTINF:-1 tvg-name="槟城 vs 星城|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/66b3836d1ca52c4aa07cecac8ae89f35.png" group-title="足球",槟城 vs 星城|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4598764.m3u8?auth_key=1796465231-0-0-eb9f78d6a013ce111a10fdd5650b54c8
+https://pullgz721.qmuiw.com/live/sd-1-4598764.m3u8?auth_key=1796465531-0-0-98462cdbf2520c59f0b03d3af39a47b7
