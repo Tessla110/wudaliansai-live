@@ -1,12 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="MUFT vs 森美兰B队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/55a1b15a4840796dcbe7cc2478915902.png" group-title="足球",MUFT vs 森美兰B队|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="内夫特亚尼克泰坦女篮B队 vs 诺金斯克斯巴达女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9450c0000b06127bb5915767e1a885e0.png" group-title="篮球",内夫特亚尼克泰坦女篮B队 vs 诺金斯克斯巴达女篮|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="仰光联 vs 蒂察尔阿尔曼|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/545790121cf7b80b0f02caec40a31ea6.png" group-title="足球",仰光联 vs 蒂察尔阿尔曼|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="荷兹利亚U19 vs 卡塔蒙耶路撒冷UI19|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/b9ea2ef707765045bed2b08ce70e1770.png" group-title="足球",荷兹利亚U19 vs 卡塔蒙耶路撒冷UI19|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="法萨巴夏普尔U19 vs 哈迪拉工人U19|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/f1c33e185821719aac3d855183125075.png" group-title="足球",法萨巴夏普尔U19 vs 哈迪拉工人U19|完场
@@ -41,11 +35,13 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="卡利地亚雅典U19 vs 泛伊奥尼亚人U19|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/1a40c896b17b53d2ea00f0043f70f519.png" group-title="足球",卡利地亚雅典U19 vs 泛伊奥尼亚人U19|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="实皆联 vs 汉达瓦迪联|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/3325b113293eb88e285eee071941783f.png" group-title="足球",实皆联 vs 汉达瓦迪联|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4640992.m3u8?auth_key=1796468895-0-0-68c6370d8297ef107180f361e868915a
-#EXTINF:-1 tvg-name="海参崴迪纳摩 vs BC萨马拉|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6a08c80b540e8347dc07b59883d0ff24.png" group-title="篮球",海参崴迪纳摩 vs BC萨马拉|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3936433.m3u8?auth_key=1796468895-0-0-82f704a741300060f117cab7e94673b9
+#EXTINF:-1 tvg-name="实皆联 vs 汉达瓦迪联|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/3325b113293eb88e285eee071941783f.png" group-title="足球",实皆联 vs 汉达瓦迪联|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="海参崴迪纳摩 vs BC萨马拉|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6a08c80b540e8347dc07b59883d0ff24.png" group-title="篮球",海参崴迪纳摩 vs BC萨马拉|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="佛罗伦萨U20 vs 卡利亚里U20|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/bf14f28a61e7603d6c49f992906da4e1.png" group-title="足球",佛罗伦萨U20 vs 卡利亚里U20|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4570764.m3u8?auth_key=1796468895-0-0-0fa2a7fabbdef06b320bdadbb9acc640
+https://pullgz721.qmuiw.com/live/sd-1-4570764.m3u8?auth_key=1796470011-0-0-c80b7fc83992dd00d0568f89816c887c
 #EXTINF:-1 tvg-name="阿拉木图军团 vs 阿克托比|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a81eda1845dc4e42af4639edcab8b80e.png" group-title="篮球",阿拉木图军团 vs 阿克托比|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3948754.m3u8?auth_key=1796468895-0-0-2c0348b3315df37b13c23e4d75911879
+https://pullgz721.qmuiw.com/live/sd-2-3948754.m3u8?auth_key=1796470011-0-0-ee7217d735290ed989a71594b4978724
+#EXTINF:-1 tvg-name="埃森勒 vs 皮纳尔|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/aaf7d289e9c8bf71d7df7b89edcd2c03.png" group-title="篮球",埃森勒 vs 皮纳尔|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3929952.m3u8?auth_key=1796470011-0-0-3828392d4be7f74fb8cd8baa2074b2bc
