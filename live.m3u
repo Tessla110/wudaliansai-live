@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="德国女足 vs 秘鲁女足|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/ba4df0a4641412b54bafdc1caee09f60.png" group-title="足球",德国女足 vs 秘鲁女足|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="克雷塔罗大学生队 vs 锡马潘冶金工人队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/0d082bc127bf31fe584e5266f405e06d.png" group-title="足球",克雷塔罗大学生队 vs 锡马潘冶金工人队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="尤卡坦省卡尔佩山 vs 德尔普罗格雷索|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/d7379af7c2a186a6db98973ceaad9b2d.png" group-title="足球",尤卡坦省卡尔佩山 vs 德尔普罗格雷索|完场
@@ -41,25 +39,27 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="卡西亚斯 vs 福塔雷萨|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7f5f87471977ef3beaf282fb215b97bf.png" group-title="篮球",卡西亚斯 vs 福塔雷萨|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="尤尼奥科林蒂安 vs 乌法兹萨|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0e569925c96627969d2575a42fb75e7b.png" group-title="篮球",尤尼奥科林蒂安 vs 乌法兹萨|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3939731.m3u8?auth_key=1796430919-0-0-631da8c458a8bb85fac42682437ba2bb
+#EXTINF:-1 tvg-name="尤尼奥科林蒂安 vs 乌法兹萨|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/0e569925c96627969d2575a42fb75e7b.png" group-title="篮球",尤尼奥科林蒂安 vs 乌法兹萨|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="布莱恩特大学 vs 布朗大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/nece326bf80c20f40fe0575ee59892f67.png" group-title="篮球",布莱恩特大学 vs 布朗大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3952315.m3u8?auth_key=1796430919-0-0-a746f02af08e4fc3aa6356cd4cc4109d
+https://pullgz721.qmuiw.com/live/sd-2-3952315.m3u8?auth_key=1796431214-0-0-eb05ff9ac04ee81b9d0091b6cef8147b
 #EXTINF:-1 tvg-name="田纳西州立大学 vs 格兰布林大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/52165c88b7fea48cbe825ab61f676a3b.png" group-title="篮球",田纳西州立大学 vs 格兰布林大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3953729.m3u8?auth_key=1796430919-0-0-643d6cd4dbc2ea8a0538eaf7e6764d79
+https://pullgz721.qmuiw.com/live/sd-2-3953729.m3u8?auth_key=1796431214-0-0-2ee1a17082da461af845a26a59c5a0b5
 #EXTINF:-1 tvg-name="亚松森瓜拉尼 vs 特立尼登斯|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/1a72de006966355cce5d44b54fa8079b.png" group-title="足球",亚松森瓜拉尼 vs 特立尼登斯|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4631250.m3u8?auth_key=1796430919-0-0-b77beb1255f60a5d1c8b8bbdc9dbcddc
+https://pullgz721.qmuiw.com/live/sd-1-4631250.m3u8?auth_key=1796431214-0-0-a3ebfe399711dc91ca3a6f94129f3508
 #EXTINF:-1 tvg-name="西部铁路女篮 vs 联合佛罗里达州女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6704afc9a288b6281c0c43aab52c4de1.png" group-title="篮球",西部铁路女篮 vs 联合佛罗里达州女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962817.m3u8?auth_key=1796430919-0-0-ab4bc075c4a6aeaf085131a106b4ee8a
+https://pullgz721.qmuiw.com/live/sd-2-3962817.m3u8?auth_key=1796431214-0-0-c7354b49b25cabab944205eabbc864fb
 #EXTINF:-1 tvg-name="辛辛那提女篮 vs 鲍尔州立女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/af9d288e67004550a1762ae437d69083.png" group-title="篮球",辛辛那提女篮 vs 鲍尔州立女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962968.m3u8?auth_key=1796430919-0-0-8facf143523a26768475d29534b29fbd
+https://pullgz721.qmuiw.com/live/sd-2-3962968.m3u8?auth_key=1796431214-0-0-8b0c16de60b136ff06da6e819384164e
 #EXTINF:-1 tvg-name="洛斯利昂 vs 康塞普西翁大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7f485205ddac421083ec5ff3b251b7a5.jpg" group-title="篮球",洛斯利昂 vs 康塞普西翁大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3960728.m3u8?auth_key=1796430919-0-0-03f78a15d23a9c82df6289a0d0b41c49
+https://pullgz721.qmuiw.com/live/sd-2-3960728.m3u8?auth_key=1796431214-0-0-b127f19ef1090dfe5f151d1227d24727
 #EXTINF:-1 tvg-name="尼亚加拉大学 vs 圣玛丽山大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/dff958a2bfb5416857285e1a9c63a9d0.png" group-title="篮球",尼亚加拉大学 vs 圣玛丽山大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3952843.m3u8?auth_key=1796430919-0-0-9832548835b297654f879b324bfed595
+https://pullgz721.qmuiw.com/live/sd-2-3952843.m3u8?auth_key=1796431214-0-0-e0e17d7d33f2c0bf7f12e78c7f272a53
 #EXTINF:-1 tvg-name="圣尼古拉斯女篮 vs 奥布拉斯女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ab33b29139c52ff70bd507086b576546.png" group-title="篮球",圣尼古拉斯女篮 vs 奥布拉斯女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962818.m3u8?auth_key=1796430919-0-0-5f14f9c4f13961ba85146315a0a3c192
+https://pullgz721.qmuiw.com/live/sd-2-3962818.m3u8?auth_key=1796431214-0-0-7498321148f03d4e7c6ddd9f619860ab
 #EXTINF:-1 tvg-name="伊利诺伊大学 vs 康涅狄格大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/1a993605a21113c926f6d3f06be12000.png" group-title="篮球",伊利诺伊大学 vs 康涅狄格大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3951982.m3u8?auth_key=1796430919-0-0-4f550b20c6a1de24903b01592163e106
+https://pullgz721.qmuiw.com/live/sd-2-3951982.m3u8?auth_key=1796431214-0-0-27ff9c57201ed80327c68932f8b23644
 #EXTINF:-1 tvg-name="西顿霍尔大学 vs 堪萨斯州立大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/58487f1626eb35493af84773507ef678.png" group-title="篮球",西顿霍尔大学 vs 堪萨斯州立大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3952756.m3u8?auth_key=1796430919-0-0-4d4ac7bc1bb008bd8ecd2cd504bf47a6
+https://pullgz721.qmuiw.com/live/sd-2-3952756.m3u8?auth_key=1796431214-0-0-7abe49a50742efb4c38130e486d977e6
+#EXTINF:-1 tvg-name="老鹰 vs 76人|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4e67b14905a05af9e1bd04406bf8690f.png" group-title="篮球",老鹰 vs 76人|视频直播
+https://pullgz721.qmuiw.com/live/hd-zh-2-3961993.m3u8?auth_key=1796431214-0-0-17e0d8cd18a71f7457d20e010b8ec47d
