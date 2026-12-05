@@ -1,12 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="伊米什利FK vs FK卡巴拉|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/22fa18548e3651bad37de2fb9fcad603.png" group-title="足球",伊米什利FK vs FK卡巴拉|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="第比利斯迪纳摩 vs 萨古拉利|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/ad24ca32a65ee246b1c20af06f4acb97.png" group-title="足球",第比利斯迪纳摩 vs 萨古拉利|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="伊比利亚1999 vs 鲁斯塔维|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/e80d49b16e8a1ea6b6d38643e1d429b0.png" group-title="足球",伊比利亚1999 vs 鲁斯塔维|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="古泰斯拖比度 vs 巴统迪纳摩|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/cad9c0e0d8ed90e53989eb85f98940fa.png" group-title="足球",古泰斯拖比度 vs 巴统迪纳摩|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="CD迪里奥 vs 埃拉维斯C队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/a494abaa4af28a4cd88536540858faad.png" group-title="足球",CD迪里奥 vs 埃拉维斯C队|完场
@@ -39,11 +33,19 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="贝联后备队 vs 卡萨酋长后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/3e7e53fd7fe8e35b132abb9533036cf1.png" group-title="足球",贝联后备队 vs 卡萨酋长后备队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="戈阿尼佐 vs 艾斯哥比度|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/6b98adf77a972216db5327bde4f20c70.png" group-title="足球",戈阿尼佐 vs 艾斯哥比度|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="索内哈 vs CD洛达|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/464ce433c449c93c2c97fff647692456.png" group-title="足球",索内哈 vs CD洛达|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="阿卡B队 vs 格但斯克戈尔塔塔学院|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4fffe970c4dad3bbce76ae2f15c9c5e7.png" group-title="篮球",阿卡B队 vs 格但斯克戈尔塔塔学院|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="波蒂莫内塞SC vs CAB马德拉|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/8a2411625dee6a2f99cf989a53e9432a.png" group-title="篮球",波蒂莫内塞SC vs CAB马德拉|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="波尔图B队 vs 科英布拉大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/b9e275b872308f3ea969dfc046b82275.png" group-title="足球",波尔图B队 vs 科英布拉大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4577954.m3u8?auth_key=1796473989-0-0-c6158b6952c647134fe60733555767d0
+https://pullgz721.qmuiw.com/live/sd-1-4577954.m3u8?auth_key=1796474501-0-0-557adfd9d497ded3766990b9d98ad5d4
 #EXTINF:-1 tvg-name="通德拉 vs 佩纳菲尔|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/4640a8c2881298c36b5c67927ce820f8.png" group-title="足球",通德拉 vs 佩纳菲尔|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4577958.m3u8?auth_key=1796473989-0-0-7fb6b930eadba1bd025e8c1800d3fbfc
+https://pullgz721.qmuiw.com/live/sd-1-4577958.m3u8?auth_key=1796474501-0-0-e980c278add2eb35af877c3f0fa866cf
 #EXTINF:-1 tvg-name="PVF人民公安 vs TNG太原|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/16b802abec41440eb4996fc68f16125b.png" group-title="足球",PVF人民公安 vs TNG太原|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4642001.m3u8?auth_key=1796473989-0-0-2057ab404ba81860380448c5d052200e
+https://pullgz721.qmuiw.com/live/sd-1-4642001.m3u8?auth_key=1796474501-0-0-4ffea430ba674a4261224abcad9ae023
+#EXTINF:-1 tvg-name="马尼拉挖掘者 vs 菲律宾陆军|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/0491de17ce3a6a750115e2453356f0ae.png" group-title="足球",马尼拉挖掘者 vs 菲律宾陆军|视频直播
+https://pullgz721.qmuiw.com/live/sd-1-4642352.m3u8?auth_key=1796474501-0-0-f4e33f85592c8e30dbd8c85df0adf00e
