@@ -1,12 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="广州龙狮后备队 vs 广东东阳光后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/23bfaea77b903738c6f7c773aef2e81b.png" group-title="篮球",广州龙狮后备队 vs 广东东阳光后备队|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="达州队 vs 广安队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/4b4b5781f290973596280310668ae7b9.png" group-title="足球",达州队 vs 广安队|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="南充队 vs 眉山队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/2001ae329e41c71964c18870b9cecec3.png" group-title="足球",南充队 vs 眉山队|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="昌江队 vs 保亭队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/e34ed56f9094e6847e2fc8510fe2b7da.png" group-title="足球",昌江队 vs 保亭队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="三沙队 vs 东方队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/109a3fa582893a0b5756b83136eda7c2.png" group-title="足球",三沙队 vs 东方队|完场
@@ -29,6 +23,12 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="博里奥庆(U19) vs 布雷斯特U19|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/0d52802eeb20cba6103a3c2c6b19431b.png" group-title="足球",博里奥庆(U19) vs 布雷斯特U19|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="哈伊杜克施普列特U19 vs 卢斯高U19|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/740cd0546cb037ffda428dfdbaba66af.png" group-title="足球",哈伊杜克施普列特U19 vs 卢斯高U19|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="奥林匹亚U19 vs 福兹纳U19|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/c953842861a25bc151203a48471dbc1b.png" group-title="足球",奥林匹亚U19 vs 福兹纳U19|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="列什蒂竞技 vs 多瑙克勒拉希|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/ace8d06bdd00655b94798b08773c802d.png" group-title="足球",列什蒂竞技 vs 多瑙克勒拉希|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="阿达雷瓦特里尼费女篮 vs 拉科鲁尼亚圣母会女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ac41e40fc5996680c3cecff2038a5ac2.png" group-title="篮球",阿达雷瓦特里尼费女篮 vs 拉科鲁尼亚圣母会女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="加那利群岛女篮 vs NB卡斯特利翁女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/61a688448586654a3300aa8c9c893efa.png" group-title="篮球",加那利群岛女篮 vs NB卡斯特利翁女篮|完场
@@ -38,6 +38,8 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="CS塔尔戈维什泰大学 vs 普洛耶什蒂大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/01098603deb4474ea47e4cd083e9f3d3.png" group-title="篮球",CS塔尔戈维什泰大学 vs 普洛耶什蒂大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="伊万诺沃 vs 下卡姆斯克石油|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/196177834c196772674834c10a7d2870.png" group-title="足球",伊万诺沃 vs 下卡姆斯克石油|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4576595.m3u8?auth_key=1796564706-0-0-45d9856d1e71a3334700c3ce097c44ba
+https://pullgz721.qmuiw.com/live/sd-1-4576595.m3u8?auth_key=1796565015-0-0-2e6dfa2b8d49ce3faa74552072beab80
 #EXTINF:-1 tvg-name="米科诺斯 vs 帕纳辛纳科斯|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d94f2819d2a0659c4bdf57593ed8786a.png" group-title="篮球",米科诺斯 vs 帕纳辛纳科斯|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3942165.m3u8?auth_key=1796564706-0-0-bb7a00a623bb348d8f8e6c143ecfc50f
+https://pullgz721.qmuiw.com/live/sd-2-3942165.m3u8?auth_key=1796565015-0-0-95bdd1a5c93996eee5b8d82466ecf4a9
+#EXTINF:-1 tvg-name="扎金索斯 vs 奥林比亚科斯B队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/aac500c6ec9744c9a6771f17d6c26aae.png" group-title="足球",扎金索斯 vs 奥林比亚科斯B队|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
