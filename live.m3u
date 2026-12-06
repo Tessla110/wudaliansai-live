@@ -1,18 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="斗牛犬 vs BC哥斯达黎加|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/22024baa83ba58349662656ac0ced9c6.png" group-title="篮球",斗牛犬 vs BC哥斯达黎加|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="托莱多大学 vs 肯特州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/374dca1cac3dfdbf2d51b652622e23d1.png" group-title="篮球",托莱多大学 vs 肯特州立大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="新奥尔良大学 vs 里奥格兰德河谷大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/deb9706e85d644999ab97c6175c05255.png" group-title="篮球",新奥尔良大学 vs 里奥格兰德河谷大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="佛罗里达农工大学 vs 田纳西州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f82b83cf856e7d8c979c4c0da284fda7.png" group-title="篮球",佛罗里达农工大学 vs 田纳西州立大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="绿城FC vs 格林贝料斗FC|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/02ac41c30278c6d4c66a1ce68f4f960a.png" group-title="足球",绿城FC vs 格林贝料斗FC|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="帕兰德森 vs 奇维尔科伊竞技|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/febe3971c4a590f8d28f8f2fd41b8d71.png" group-title="篮球",帕兰德森 vs 奇维尔科伊竞技|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="五月二日体育会后备队 vs 巴拉圭国民后备队|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/06bb9203fe0287e8873e233f159fb71e.png" group-title="足球",五月二日体育会后备队 vs 巴拉圭国民后备队|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="洛斯利昂 vs 康塞普西翁大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7f485205ddac421083ec5ff3b251b7a5.jpg" group-title="篮球",洛斯利昂 vs 康塞普西翁大学|完场
@@ -29,13 +17,19 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="加州州立富勒顿分校 vs 加州州立大学长滩分校|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3dac1f603c80ff43cc1018b0b45ed147.png" group-title="篮球",加州州立富勒顿分校 vs 加州州立大学长滩分校|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="旧金山大学 vs 南达科他大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/cad45c458fbbbd5aeef134274947bdb3.png" group-title="篮球",旧金山大学 vs 南达科他大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3952113.m3u8?auth_key=1796522872-0-0-ac0c45f64ba6893e8f70150b7545d34a
+#EXTINF:-1 tvg-name="旧金山大学 vs 南达科他大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/cad45c458fbbbd5aeef134274947bdb3.png" group-title="篮球",旧金山大学 vs 南达科他大学|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="卫奇塔州立 vs 博伊西州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/265478fdc99d6f591fe0983207627644.png" group-title="篮球",卫奇塔州立 vs 博伊西州立大学|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="大急流城黄金 vs 威斯康星牧群|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6a0fe581252a41a64175f1f59b7f1141.png" group-title="篮球",大急流城黄金 vs 威斯康星牧群|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="阿比利基督大学 vs 南达科他州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d2d01f88fabb480a98c514f95cbce8e3.png" group-title="篮球",阿比利基督大学 vs 南达科他州立大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="拉玛尔大学 vs 西北州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/04392db64cf0b274711ff5520348640e.png" group-title="篮球",拉玛尔大学 vs 西北州立大学|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="普莱森特法山 vs 波特莫尔联|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/bd204b38f3037dcd4478b7782e08519c.png" group-title="足球",普莱森特法山 vs 波特莫尔联|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="马歇尔大学 vs 贝桑库克曼大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4b78a0ab77744485aa2a07313b7f3001.png" group-title="篮球",马歇尔大学 vs 贝桑库克曼大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="密苏里大学堪萨斯城分校 vs 杜肯大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/46bd2d782ff4943ce828e2c20653aeec.png" group-title="篮球",密苏里大学堪萨斯城分校 vs 杜肯大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
@@ -43,19 +37,25 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="乌拉圭民族 vs 尤文提度|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/aa97d18606e06696fd770ed04a5d040b.png" group-title="足球",乌拉圭民族 vs 尤文提度|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="伊萨贝拉女篮 vs 卡瓜斯女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a2edda5aca359ea2352ac1749ba152e3.png" group-title="篮球",伊萨贝拉女篮 vs 卡瓜斯女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962626.m3u8?auth_key=1796522872-0-0-35fde58b96254e254f80003664981fd2
+#EXTINF:-1 tvg-name="伊萨贝拉女篮 vs 卡瓜斯女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a2edda5aca359ea2352ac1749ba152e3.png" group-title="篮球",伊萨贝拉女篮 vs 卡瓜斯女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="马那瓜 vs UNAN马纳瓜|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/e2ee59096dca5411532787f1c5b4cc8e.png" group-title="足球",马那瓜 vs UNAN马纳瓜|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="布卡拉曼加 vs 百万富翁|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/70c92764e181ce7abe6176c411a93fe3.png" group-title="足球",布卡拉曼加 vs 百万富翁|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="卡利体育会 vs 卡利美洲|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/b997a2811a0caed43ff38b631a708420.png" group-title="足球",卡利体育会 vs 卡利美洲|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4674957.m3u8?auth_key=1796522872-0-0-2071bf1ed24a2286022924396f645748
 #EXTINF:-1 tvg-name="国际FA vs 路斯天使|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/597d6547f5c6d6e6ca19406c27f9ead7.png" group-title="足球",国际FA vs 路斯天使|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="活塞 vs 凯尔特人|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/3f82122a48e98eaccc5e71307eba801a.png" group-title="篮球",活塞 vs 凯尔特人|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3961995.m3u8?auth_key=1796522872-0-0-4ee2382fa0655c5bf6ba86e0bac100bb
+https://pullgz721.qmuiw.com/live/hd-zh-2-3961995.m3u8?auth_key=1796523724-0-0-22dc9cecfecfc3688c3f816d2d8c051b
 #EXTINF:-1 tvg-name="新英格兰革命 vs 哥伦布机员|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/f1b7c49790e05778f194ed436515b240.png" group-title="足球",新英格兰革命 vs 哥伦布机员|视频直播
-https://pullgz721.qmuiw.com/live/hd-en-1-4675439.m3u8?auth_key=1796522872-0-0-e69250155694ab01df3f39ec0b7b7896
+https://pullgz721.qmuiw.com/live/hd-en-1-4675439.m3u8?auth_key=1796523724-0-0-b574eb666f1966412518c462574daa0a
 #EXTINF:-1 tvg-name="贝尔蒙特大学 vs 中田纳西州立大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4008a28ae4bf09749c8389049aced785.png" group-title="篮球",贝尔蒙特大学 vs 中田纳西州立大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3949957.m3u8?auth_key=1796522872-0-0-91938200970e000a693120490abf5609
+https://pullgz721.qmuiw.com/live/sd-2-3949957.m3u8?auth_key=1796523724-0-0-be20f0db825de4af37db72dd2c38380c
+#EXTINF:-1 tvg-name="大峡谷大学 vs 圣塔克拉拉大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/94ef70bafbac2caac03a95144d378291.png" group-title="篮球",大峡谷大学 vs 圣塔克拉拉大学|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3949958.m3u8?auth_key=1796523724-0-0-9c10897f751f9aea68901c9212e9af8f
+#EXTINF:-1 tvg-name="辛辛那提大学 vs 泽维尔大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ebc194e5279b4025a076f64129b1cdd9.png" group-title="篮球",辛辛那提大学 vs 泽维尔大学|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3952816.m3u8?auth_key=1796523724-0-0-c380f7ac9419f789aecd3208c47e92eb
+#EXTINF:-1 tvg-name="爱荷华州立 vs 普渡大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6e0c52848b055416fdc695100cfe53cb.png" group-title="篮球",爱荷华州立 vs 普渡大学|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3953491.m3u8?auth_key=1796523724-0-0-f42c51dc84d1a610c6e2e915c78ece46
+#EXTINF:-1 tvg-name="北亚利桑那大学 vs 蒙大拿州立大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/49ed53216b92130d52d2860a546d25de.png" group-title="篮球",北亚利桑那大学 vs 蒙大拿州立大学|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3953476.m3u8?auth_key=1796523724-0-0-cceec6998d931f051530d3a6e2401223
