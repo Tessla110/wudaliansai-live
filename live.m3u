@@ -1,10 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="圣地亚哥州立大学 vs 内华达大学拉斯维加斯分校|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/28f717b8895b478baa358f954d198c22.png" group-title="篮球",圣地亚哥州立大学 vs 内华达大学拉斯维加斯分校|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="撕裂之城混音 vs 山谷太阳|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c1c79638523de158f39a86a16196279f.png" group-title="篮球",撕裂之城混音 vs 山谷太阳|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="西弗吉尼亚大学 vs 弗吉尼亚理工大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/39c04cb55044fad98b95748ea09f4d34.png" group-title="篮球",西弗吉尼亚大学 vs 弗吉尼亚理工大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="波士顿大学 vs 新罕布什尔大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/321d2534a97b3ef4353ac149a00a9e83.png" group-title="篮球",波士顿大学 vs 新罕布什尔大学|完场
@@ -16,6 +12,8 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="基多大学体育 vs 山谷独立|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/8b048da33a06a2257101bb110b81e290.png" group-title="足球",基多大学体育 vs 山谷独立|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="PVV vs SV弗洛拉|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/33e541ab956bca5ac12792ddf08a90a8.png" group-title="足球",PVV vs SV弗洛拉|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="弗鲁米嫩塞女足U20 vs 科林蒂安女足U20|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/80e363e5482ec756f7e739d705952b2c.png" group-title="足球",弗鲁米嫩塞女足U20 vs 科林蒂安女足U20|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="基亚帕斯足球会二队 vs 职业训练营|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/c84c16e5db37ee302076d6f7e8c6bd6e.png" group-title="足球",基亚帕斯足球会二队 vs 职业训练营|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
@@ -44,10 +42,10 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="弗拉门戈 vs 蒙特维多国民|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/077eead9927e8476c70b27423669563f.png" group-title="篮球",弗拉门戈 vs 蒙特维多国民|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="特洛伊大学 vs 阿拉巴马大学伯明翰分校|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2b15661c58c8468d99a0c1e5c1bdad9a.png" group-title="篮球",特洛伊大学 vs 阿拉巴马大学伯明翰分校|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3952246.m3u8?auth_key=1796515861-0-0-8ba2015b97eb088fdaa08c4d18081d5e
+https://pullgz721.qmuiw.com/live/sd-2-3952246.m3u8?auth_key=1796516201-0-0-eb3bc528a7dc1ea8d11a375747cf8df0
 #EXTINF:-1 tvg-name="奥斯汀皮耶州立 vs 肯尼索州立|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/nd1e7dbfdcf513ee6c419596bcdc6b4ca.png" group-title="篮球",奥斯汀皮耶州立 vs 肯尼索州立|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3951657.m3u8?auth_key=1796515861-0-0-8155adebeb8ec584d7aa8dab9a429b27
+https://pullgz721.qmuiw.com/live/sd-2-3951657.m3u8?auth_key=1796516201-0-0-655469a5e19dc7ae3863b6d3a6672d1a
 #EXTINF:-1 tvg-name="佩纳罗尔LDD女篮 vs 内乌肯独立女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ca01f2bbb9814335a6e545304d38e33a.png" group-title="篮球",佩纳罗尔LDD女篮 vs 内乌肯独立女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3963128.m3u8?auth_key=1796515861-0-0-d7d61840e29972ebba33e5fe003a8f54
+https://pullgz721.qmuiw.com/live/sd-2-3963128.m3u8?auth_key=1796516201-0-0-4a7fccae9020283dd42e4803b00ce120
 #EXTINF:-1 tvg-name="托莱多大学 vs 肯特州立大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/374dca1cac3dfdbf2d51b652622e23d1.png" group-title="篮球",托莱多大学 vs 肯特州立大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3951745.m3u8?auth_key=1796515861-0-0-09051213873f2813b2c444740cf56366
+https://pullgz721.qmuiw.com/live/sd-2-3951745.m3u8?auth_key=1796516201-0-0-800906d44efb92fee64c15bcdda2775d
