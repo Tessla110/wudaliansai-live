@@ -1,10 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="科罗拉多大学 vs 科罗拉多州立大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/10eb3caf422d16dc43d0a9999eebf606.png" group-title="篮球",科罗拉多大学 vs 科罗拉多州立大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="开拓者 vs 灰熊|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4512175b1415f69816e816160093bcc0.png" group-title="篮球",开拓者 vs 灰熊|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="蓝十字 vs 托卢卡|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/2addd50487c8f61276d5fff8714f6a5c.png" group-title="足球",蓝十字 vs 托卢卡|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="尼罗卡 vs 戈达瓦里|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/d392af84ae39f12d4b8e8ccd6bae229a.png" group-title="足球",尼罗卡 vs 戈达瓦里|完场
@@ -43,27 +39,31 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="品川区篮球队 vs 山口爱国者|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/c7ca68ab3020e187d917fe8a0f467665.png" group-title="篮球",品川区篮球队 vs 山口爱国者|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="鹿儿岛列布尼斯 vs 东京地球之友|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7d7e829e1d19b3f7e0a71d0a85ed8e97.png" group-title="篮球",鹿儿岛列布尼斯 vs 东京地球之友|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3935047.m3u8?auth_key=1796537545-0-0-af3907593a0aa3e7872a7a25a4696de8
+#EXTINF:-1 tvg-name="鹿儿岛列布尼斯 vs 东京地球之友|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/7d7e829e1d19b3f7e0a71d0a85ed8e97.png" group-title="篮球",鹿儿岛列布尼斯 vs 东京地球之友|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="加州大学洛杉矶分校 vs 冈萨加大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/62e12b53d02bfa060c0cba50b87cf948.png" group-title="篮球",加州大学洛杉矶分校 vs 冈萨加大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3951710.m3u8?auth_key=1796537545-0-0-68841261ae74017be23e6e9dafcb7eee
+https://pullgz721.qmuiw.com/live/sd-2-3951710.m3u8?auth_key=1796538481-0-0-31d235d83a8b993fd9ffe6dfa9bc40eb
 #EXTINF:-1 tvg-name="佐贺气球人 vs 岛根魔术|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/4c8413136eb5016607ee093a802f90c3.png" group-title="篮球",佐贺气球人 vs 岛根魔术|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3935546.m3u8?auth_key=1796537545-0-0-ab97aff8280edc5f4f85b091f32cb73e
+https://pullgz721.qmuiw.com/live/sd-2-3935546.m3u8?auth_key=1796538481-0-0-61c453916a92d818e4525ee38ae507b5
 #EXTINF:-1 tvg-name="神户胜利船U21 vs 浦和红钻U21|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/2f04d6a0b52a46858373c257a4b5f87e.png" group-title="足球",神户胜利船U21 vs 浦和红钻U21|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4669814.m3u8?auth_key=1796537545-0-0-3867eb45471c4888e071251e8da57313
+https://pullgz721.qmuiw.com/live/sd-1-4669814.m3u8?auth_key=1796538481-0-0-65a4430632cecde01835ca77e3887852
 #EXTINF:-1 tvg-name="沼津青蓝 vs FC本田|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/93f986d33eb450bfbee18b2c72ab2fc9.png" group-title="足球",沼津青蓝 vs FC本田|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4625011.m3u8?auth_key=1796537545-0-0-23312930c6b338d66f8ebd9c61602e21
+https://pullgz721.qmuiw.com/live/sd-1-4625011.m3u8?auth_key=1796538481-0-0-b234a1373328bf6adad5d8079a15027b
 #EXTINF:-1 tvg-name="香颂魔术女篮 vs 爱信飞翼女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/9b600035c268ec03a5badfb0eb28db87.png" group-title="篮球",香颂魔术女篮 vs 爱信飞翼女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3929682.m3u8?auth_key=1796537545-0-0-0d78fd24c7651754d814bcf02f36e25e
+https://pullgz721.qmuiw.com/live/sd-2-3929682.m3u8?auth_key=1796538481-0-0-c0e2f1807cd353cce806a87ab1d0e873
 #EXTINF:-1 tvg-name="全北现代 vs 仁川联|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/ee2117f952745163fecfa4b74a6a2bea.png" group-title="足球",全北现代 vs 仁川联|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4662808.m3u8?auth_key=1796537545-0-0-d481a06cbb6d420fd12f906ad438c2e1
+https://pullgz721.qmuiw.com/live/sd-1-4662808.m3u8?auth_key=1796538481-0-0-bcdab254222cebbbae9ab2862ae40c24
 #EXTINF:-1 tvg-name="江原FC vs FC首尔|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/771a93ae7f62b1a47a71c3d62b89dca3.png" group-title="足球",江原FC vs FC首尔|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4662809.m3u8?auth_key=1796537545-0-0-ee0aa20398424321e1655d9b96f9289e
+https://pullgz721.qmuiw.com/live/sd-1-4662809.m3u8?auth_key=1796538481-0-0-5f51db1bf2b180c2589e2504c2ac2337
 #EXTINF:-1 tvg-name="大田市民 vs 蔚山HD|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/090eeb1513e8f1d0cf6d8647d10b2eea.png" group-title="足球",大田市民 vs 蔚山HD|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4662810.m3u8?auth_key=1796537545-0-0-fc661efeb9d6fbf5a00ab4bb2e14d279
+https://pullgz721.qmuiw.com/live/sd-1-4662810.m3u8?auth_key=1796538481-0-0-61017c863c7ee93d9ebaa72058b37476
 #EXTINF:-1 tvg-name="水原KT音速弹 vs 釜山宙斯盾|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/624b1a84ff50919f44835640108bdd42.png" group-title="篮球",水原KT音速弹 vs 釜山宙斯盾|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3933382.m3u8?auth_key=1796537545-0-0-9353d461298f080ea35611d633a41fef
+https://pullgz721.qmuiw.com/live/sd-2-3933382.m3u8?auth_key=1796538481-0-0-653139e96b6119595c597728a1fc1311
 #EXTINF:-1 tvg-name="大邱石油公社飞马 vs 首尔三星雷电|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/efd37503ae5595e7bf12836f0173e948.png" group-title="篮球",大邱石油公社飞马 vs 首尔三星雷电|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3933956.m3u8?auth_key=1796537545-0-0-4ae6118315a30bfac212fe74536d7323
+https://pullgz721.qmuiw.com/live/sd-2-3933956.m3u8?auth_key=1796538481-0-0-3038afe4bd9edf428c579cb8b95e271c
 #EXTINF:-1 tvg-name="南方黄眼企鹅女篮 vs 陶兰加怀伊女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/6e46c86df4d3da8c33d691e00d7dd833.png" group-title="篮球",南方黄眼企鹅女篮 vs 陶兰加怀伊女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962355.m3u8?auth_key=1796537545-0-0-159cd29f66743e10738686a9be76fe3e
+https://pullgz721.qmuiw.com/live/sd-2-3962355.m3u8?auth_key=1796538481-0-0-75b3d693761cf2de414279889dd25017
+#EXTINF:-1 tvg-name="广岛三箭 vs 神户胜利船|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/c81d5ff7a33a4f6a9312a8703f619352.png" group-title="足球",广岛三箭 vs 神户胜利船|视频直播
+https://pullgz721.qmuiw.com/live/sd-1-4555343.m3u8?auth_key=1796538481-0-0-fa5142a3fc9ae150db7766645d2930f1
+#EXTINF:-1 tvg-name="仙台七夕 vs 湘南丽海|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/514eb329116806ef998ead8b3ccb5612.png" group-title="足球",仙台七夕 vs 湘南丽海|视频直播
+https://pullgz721.qmuiw.com/live/sd-1-4555768.m3u8?auth_key=1796538481-0-0-900562864f19c7f0d38917b84dc81bc1
