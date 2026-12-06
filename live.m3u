@@ -1,14 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="艾美利亚诺体育 vs 亚松森自由|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/ec0f8a958c5377d09fd3e52ba2f77b06.png" group-title="足球",艾美利亚诺体育 vs 亚松森自由|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="詹宁斯手雷 vs 彼戈茨子弹|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/5cdcc62a58324292a083227cbf748eb0.png" group-title="足球",詹宁斯手雷 vs 彼戈茨子弹|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="波瓦 vs 奥利维伦斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/829f25bfcf5716c67335de7c4b4c58d8.png" group-title="篮球",波瓦 vs 奥利维伦斯|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="CD法斯女足 vs FC阿里安沙女足|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/30b2d986f247e4cac38c3f4de5767e99.png" group-title="足球",CD法斯女足 vs FC阿里安沙女足|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="阿卡德米高女篮 vs 布拉加女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/39cbd0c8524ba97975d0e25aa1c4dc02.png" group-title="篮球",阿卡德米高女篮 vs 布拉加女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="卡里多斯女篮 vs GD加法尼亚|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a37b7fc53ecfe3c747dc737640b39f63.png" group-title="篮球",卡里多斯女篮 vs GD加法尼亚|完场
@@ -33,13 +25,19 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="PVV vs SV弗洛拉|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/33e541ab956bca5ac12792ddf08a90a8.png" group-title="足球",PVV vs SV弗洛拉|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="基亚帕斯足球会二队 vs 职业训练营|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/c84c16e5db37ee302076d6f7e8c6bd6e.png" group-title="足球",基亚帕斯足球会二队 vs 职业训练营|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="悍蟹B队 vs 帕丘卡土佐|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/71080c5e7d5b7f98dc8acacc060e7998.png" group-title="足球",悍蟹B队 vs 帕丘卡土佐|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="埃卡泰佩克FC vs 中央联盟俱乐部|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/f8fefa1062b7f72982263757680421c0.png" group-title="足球",埃卡泰佩克FC vs 中央联盟俱乐部|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="UDLAP vs UP 墨西哥|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d5f7b7d7918e9e248eb3320b556a348e.jpg" group-title="篮球",UDLAP vs UP 墨西哥|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="波特兰女篮 vs 华盛顿州立大学女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ea096c0dbe8986a3c5961e1459315084.png" group-title="篮球",波特兰女篮 vs 华盛顿州立大学女篮|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="迈阿密大学 vs 斯泰森大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2d90ed363d636b61f83928f45739d646.png" group-title="篮球",迈阿密大学 vs 斯泰森大学|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="麦克尼斯州立 vs 休斯顿基督大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/04626efc81ea8fb7c119a3e682abd699.png" group-title="篮球",麦克尼斯州立 vs 休斯顿基督大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="波特兰州立大学 vs 爱达荷大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/5ca6ccf6a03042a3a41cf820ab5e04b7.png" group-title="篮球",波特兰州立大学 vs 爱达荷大学|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
@@ -47,11 +45,13 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="塔奇拉竞技 vs 卡拉波波|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/9829676db6c5f615b441eb7b13a8b413.png" group-title="足球",塔奇拉竞技 vs 卡拉波波|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="韦朱特拉体育 vs IFAC|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/43be1febd8166024f1ee59e8c9203d42.png" group-title="足球",韦朱特拉体育 vs IFAC|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="弗拉门戈 vs 蒙特维多国民|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/077eead9927e8476c70b27423669563f.png" group-title="篮球",弗拉门戈 vs 蒙特维多国民|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3962178.m3u8?auth_key=1796515202-0-0-400f1bbdbf2d0c6742f857ae893fecc5
+https://pullgz721.qmuiw.com/live/sd-2-3962178.m3u8?auth_key=1796515512-0-0-e15bff9997c8a009018113a75afe9536
 #EXTINF:-1 tvg-name="特洛伊大学 vs 阿拉巴马大学伯明翰分校|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/2b15661c58c8468d99a0c1e5c1bdad9a.png" group-title="篮球",特洛伊大学 vs 阿拉巴马大学伯明翰分校|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3952246.m3u8?auth_key=1796515202-0-0-15c810bc4892506bf6f3cc61207d6ab1
+https://pullgz721.qmuiw.com/live/sd-2-3952246.m3u8?auth_key=1796515512-0-0-42d5e6b2bf2fe251801b03cbfc12d758
 #EXTINF:-1 tvg-name="奥斯汀皮耶州立 vs 肯尼索州立|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/nd1e7dbfdcf513ee6c419596bcdc6b4ca.png" group-title="篮球",奥斯汀皮耶州立 vs 肯尼索州立|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3951657.m3u8?auth_key=1796515202-0-0-dc5153598e03422057b955c619122b61
+https://pullgz721.qmuiw.com/live/sd-2-3951657.m3u8?auth_key=1796515512-0-0-5372d38edd97931c148ba2514df30650
 #EXTINF:-1 tvg-name="佩纳罗尔LDD女篮 vs 内乌肯独立女篮|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ca01f2bbb9814335a6e545304d38e33a.png" group-title="篮球",佩纳罗尔LDD女篮 vs 内乌肯独立女篮|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3963128.m3u8?auth_key=1796515202-0-0-835ef450ba3bae04aafb1766f054893c
+https://pullgz721.qmuiw.com/live/sd-2-3963128.m3u8?auth_key=1796515512-0-0-fb2f5818cda297dae9290accf764accd
