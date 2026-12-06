@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="尼亚加拉大学 vs 莱德大学|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/dff958a2bfb5416857285e1a9c63a9d0.png" group-title="篮球",尼亚加拉大学 vs 莱德大学|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="依隆大学 vs 北卡罗来纳卫斯理学院|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/88b7a320268c0e97dfffb889761da0c6.png" group-title="篮球",依隆大学 vs 北卡罗来纳卫斯理学院|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="查尔斯顿大学 vs 戴维森学院|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/d6e4b917757e1e5da38558288566b629.png" group-title="篮球",查尔斯顿大学 vs 戴维森学院|完场
@@ -40,16 +38,20 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="东伊利诺伊女篮 vs 密苏里女篮|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/f52f075d3cea4484958c2b9e71a2ea41.png" group-title="篮球",东伊利诺伊女篮 vs 密苏里女篮|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="拉巴特联盟 vs 伊蒂哈德丹吉尔|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/1f0293c89e32800cf5132bd8ed169fec.png" group-title="足球",拉巴特联盟 vs 伊蒂哈德丹吉尔|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4632895.m3u8?auth_key=1796593663-0-0-fffdc9aa774e3a58c2bf25a6598d9708
+https://pullgz721.qmuiw.com/live/sd-1-4632895.m3u8?auth_key=1796593966-0-0-7f33964a7d6f64b59d8cbcbeeea2f528
 #EXTINF:-1 tvg-name="赫罗纳 vs 巴拉多利德|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/006ce259b33ef72dd5570cfa8dc39f38.png" group-title="足球",赫罗纳 vs 巴拉多利德|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4567395.m3u8?auth_key=1796593663-0-0-b58310aa7221a3f856ed3413ad0e7886
+https://pullgz721.qmuiw.com/live/sd-1-4567395.m3u8?auth_key=1796593966-0-0-7ff09b63d72874d07a25c89215159100
 #EXTINF:-1 tvg-name="马夫拉 vs 葡萄牙竞技|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/cb77637e1d20cac74b83b0c567f8eb05.png" group-title="足球",马夫拉 vs 葡萄牙竞技|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4662118.m3u8?auth_key=1796593663-0-0-6334a678537a27959328b1f1ec13af70
+https://pullgz721.qmuiw.com/live/sd-1-4662118.m3u8?auth_key=1796593966-0-0-b36e2e2e1f72c49195f2dc452bb1d3e4
 #EXTINF:-1 tvg-name="北卡罗莱纳大学 vs 巴特勒大学|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fab4793422e0b067b9e72fc43715c4a1.png" group-title="篮球",北卡罗莱纳大学 vs 巴特勒大学|视频直播
-https://pullgz721.qmuiw.com/live/sd-2-3951503.m3u8?auth_key=1796593663-0-0-7f9e96dea77a6d87306c6fadca9c617f
+https://pullgz721.qmuiw.com/live/sd-2-3951503.m3u8?auth_key=1796593966-0-0-711e58eacc61d86e157053c1d2ecadd3
+#EXTINF:-1 tvg-name="蒙特歌湾联 vs 瑰宝海滩|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/ac96fe7fc9b7f370a318b00c980eb323.png" group-title="足球",蒙特歌湾联 vs 瑰宝海滩|完场
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="伊利诺芝加哥分校 vs 克莱门特|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ff9662b644dcedaacab2399a46bc5b44.png" group-title="篮球",伊利诺芝加哥分校 vs 克莱门特|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="拉巴斯准备 vs GV圣何塞|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/4f5b815aa7bca0be2a325494997ad29e.png" group-title="足球",拉巴斯准备 vs GV圣何塞|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4675410.m3u8?auth_key=1796593663-0-0-38e163e58b3be608261fc201e1bf9011
+https://pullgz721.qmuiw.com/live/sd-1-4675410.m3u8?auth_key=1796593966-0-0-fd2ad328cb03975b8f3ca1c492bcf43d
 #EXTINF:-1 tvg-name="玻利瓦尔 vs 奥罗拉|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/97b953630af2877305a6bcb90444dc72.png" group-title="足球",玻利瓦尔 vs 奥罗拉|视频直播
-https://pullgz721.qmuiw.com/live/sd-1-4675411.m3u8?auth_key=1796593663-0-0-aab4601402964f3df40abf4cf89dc97e
+https://pullgz721.qmuiw.com/live/sd-1-4675411.m3u8?auth_key=1796593966-0-0-69c91ecd35724803207c9d0df58054c7
+#EXTINF:-1 tvg-name="瓜比拉 vs 玻利维亚巴洛比学院|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/d390f3b4be2499face8eb4af0e73140e.png" group-title="足球",瓜比拉 vs 玻利维亚巴洛比学院|视频直播
+https://pullgz721.qmuiw.com/live/sd-1-4675412.m3u8?auth_key=1796593966-0-0-6b1fdf756e1cecf511bb8c96ccbaafe5
