@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/jkwu5472/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="安托法加斯塔 vs 圣马洛科斯|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/d5fcb1f5fa4781a872eb40a81563c526.png" group-title="足球",安托法加斯塔 vs 圣马洛科斯|完场
-https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="麦德林独立 vs 国民竞技|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/9a1ee5be318243119bc7dede91e375ea.png" group-title="足球",麦德林独立 vs 国民竞技|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="奥林匹奥 vs 西波列蒂|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/0ce901cbb6d75c07062e4b158c877b28.png" group-title="足球",奥林匹奥 vs 西波列蒂|完场
@@ -41,12 +39,14 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="罗萨里奥中央 vs 博卡青年|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/925e9365900b159acf4493eb401fdc18.png" group-title="足球",罗萨里奥中央 vs 博卡青年|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
-#EXTINF:-1 tvg-name="掘金 vs 国王|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/403a12aa187f47045c18d137cd8103dc.png" group-title="篮球",掘金 vs 国王|视频直播
-https://pullgz721.qmuiw.com/live/hd-zh-2-3962056.m3u8?auth_key=1796613148-0-0-9c179d92e7359f31d1acb6fa041e5710
-#EXTINF:-1 tvg-name="瓜达拉哈拉 vs 蒙特雷|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/872867a492989e6a9a0785cfd0a40680.png" group-title="足球",瓜达拉哈拉 vs 蒙特雷|视频直播
-https://pullgz721.qmuiw.com/live/hd-en-1-4674214.m3u8?auth_key=1796613148-0-0-995d790c63f431f568b62b65e5708f64
-#EXTINF:-1 tvg-name="台北市立大学 vs 高雄师大|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a9bbcb9cf6561d99fac83bab90fc10d4.png" group-title="篮球",台北市立大学 vs 高雄师大|未开赛
+#EXTINF:-1 tvg-name="丹佛萨尔瓦多 vs 埃克拉姆|完场" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/fa72fe4cd76a441a80386a0e0c23da43.png" group-title="篮球",丹佛萨尔瓦多 vs 埃克拉姆|完场
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="掘金 vs 国王|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/403a12aa187f47045c18d137cd8103dc.png" group-title="篮球",掘金 vs 国王|视频直播
+https://pullgz721.qmuiw.com/live/hd-zh-2-3962056.m3u8?auth_key=1796616405-0-0-36f355cdadc4294c64b08c84bf7630e2
+#EXTINF:-1 tvg-name="瓜达拉哈拉 vs 蒙特雷|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/872867a492989e6a9a0785cfd0a40680.png" group-title="足球",瓜达拉哈拉 vs 蒙特雷|视频直播
+https://pullgz721.qmuiw.com/live/hd-en-1-4674214.m3u8?auth_key=1796616405-0-0-868efeb2c4adb9c53b338d4766f1f8b1
+#EXTINF:-1 tvg-name="台北市立大学 vs 高雄师大|视频直播" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/a9bbcb9cf6561d99fac83bab90fc10d4.png" group-title="篮球",台北市立大学 vs 高雄师大|视频直播
+https://pullgz721.qmuiw.com/live/sd-2-3960877.m3u8?auth_key=1796616405-0-0-f8a321821d9bff039971a857c44dee6d
 #EXTINF:-1 tvg-name="泰国黑南方巨兽龙 vs 泰国暹罗风暴|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/20d0f8fff948400485ba997f118cd59d.png" group-title="篮球",泰国黑南方巨兽龙 vs 泰国暹罗风暴|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="中信学院 vs 体育大学|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/b1c6e98cee66effe11ef2c74fae08ac8.png" group-title="篮球",中信学院 vs 体育大学|未开赛
@@ -76,4 +76,6 @@ https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="新疆广汇能源后备队 vs 广州龙狮后备队|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/basket/ndc4e088ffca0baf40c883d07b4fa37c9.png" group-title="篮球",新疆广汇能源后备队 vs 广州龙狮后备队|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
 #EXTINF:-1 tvg-name="博乐大学U21 vs 武里南联U21|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/698c5dc9de07d25819751b785dea63bc.png" group-title="足球",博乐大学U21 vs 武里南联U21|未开赛
+https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
+#EXTINF:-1 tvg-name="UP格斗马鲁 vs 亚当森猎鹰|未开赛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/team/foot/59a9f38c661a556f39e819e1ffd18394.png" group-title="足球",UP格斗马鲁 vs 亚当森猎鹰|未开赛
 https://cdn.jsdelivr.net/gh/jkwu5472/first/media.m3u8
